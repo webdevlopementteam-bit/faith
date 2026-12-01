@@ -1,384 +1,476 @@
-"use client"; // Required for Next.js App Router
-
-import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { motion } from "framer-motion";
+
+const PHONE_HREF = "tel:+919871580960";
+const WHATSAPP_HREF = "https://wa.me/919871580960";
+
+const specs = [
+  ["Blowing Capacity", "1 Ltr"],
+  ["Screw Diameter", "55 mm"],
+  ["Max. Plasticizing Capacity", "30 Kg/Hr"],
+  ["Dry Cycle / Min", "20"],
+  ["Blowing Pressure", "0.8 MPa"],
+  ["Heating Zones", "5"],
+  ["Mould Opening Stroke", "200 mm"],
+  ["Max. Container Diameter", "125 mm"],
+  ["Country of Origin", "Made in India"],
+];
+
+const delhiAdvantages = [
+  [
+    "🚚 Faster delivery:",
+    "A shorter distance means less time between your order and installation.",
+  ],
+  [
+    "🔧 Quicker installation support:",
+    "Our team can reach your unit in Noida, Meerut or nearby UP locations without long-distance delays.",
+  ],
+  [
+    "⚡ Faster response for repairs and spare parts:",
+    "When a machine stops, every hour costs you production. A nearby manufacturer can respond much sooner than one located across the country.",
+  ],
+  [
+    "🤝 Visit the factory:",
+    "You can see your machine being built and tested before dispatch.",
+  ],
+];
+
+const whyChoose = [
+  [
+    "25+ years of experience:",
+    "We have been manufacturing blow moulding machines since 2000.",
+  ],
+  [
+    "Direct factory dealing:",
+    "There are no middlemen between you and the people who built your machine.",
+  ],
+  [
+    "100% in-house manufacturing:",
+    "We design, build and test every machine ourselves.",
+  ],
+  [
+    "Customised machines:",
+    "We configure the machine for your container size, shape and production volume.",
+  ],
+  [
+    "Quality checks at every stage:",
+    "Your machine performs reliably from day one.",
+  ],
+  [
+    "Auto De-Flashing technology:",
+    "You get clean containers without manual trimming, which saves labour and time.",
+  ],
+];
+
+const machineRange = [
+  ["Single Head", "Startups and low to medium production"],
+  ["Double Head", "Higher output with a balanced investment"],
+  ["Triple Head", "High-volume, large-scale production"],
+  ["Single Stage / Double Stage", "Choice of process based on your product"],
+  ["Accumulator Head", "Larger containers, jerry cans and drums"],
+  ["Auto De-Flashing", "Clean finish with lower manual labour"],
+];
+
+const popularModels = [
+  [
+    "1 Litre Single Head Single Stage Machine with V-Strip",
+    "/products/faith-1-liter-single-head-single-stage-blow-molding-machine-with-v-strip/",
+  ],
+  [
+    "5 Litre Single Head Single Stage Machine",
+    "/products/5-liter-single-head-single-stage-blow-molding-machine/",
+  ],
+  [
+    "250ml Double Stage Triple Head Machine",
+    "/products/250ml-double-stage-triple-head-blow-molding-machine/",
+  ],
+  [
+    "1 Litre Triple Head Double Stage with Auto De-Flashing",
+    "/products/2ltr-triple-head-double-station-with-auto-de-flashing-system/",
+  ],
+  [
+    "Accumulator Blow Moulding Machine",
+    "/products/accumulator-blow-moulding-machine-manufacturer/",
+  ],
+];
+
+const serviceAreas = [
+  [
+    "Blow Moulding Machine Manufacturer in Noida:",
+    "We help packaging and FMCG businesses in Noida set up production quickly, backed by our short distance from the city.",
+  ],
+  [
+    "Blow Moulding Machine Manufacturer in Meerut:",
+    "Meerut businesses get the same direct installation and after-sales support from our Delhi facility.",
+  ],
+  [
+    "Ghaziabad and the rest of UP:",
+    "We supply and support industrial units across western UP and the wider state.",
+  ],
+];
+
+const industries = [
+  "Packaging and FMCG",
+  "Edible oil and lubricant bottling",
+  "Chemical, phenyl and detergent packaging",
+  "Water and beverage containers",
+  "Jerry cans and industrial containers",
+];
+
+const orderSteps = [
+  [
+    "Share your requirement:",
+    "Tell us your container size, material and daily output.",
+  ],
+  [
+    "Get a recommendation and quote:",
+    "We suggest the right machine and send you a clear quotation.",
+  ],
+  [
+    "Manufacturing and testing:",
+    "Your machine is built and quality-checked at our Delhi facility.",
+  ],
+  [
+    "Delivery and installation:",
+    "We deliver to your unit in UP and set up the machine with operator guidance.",
+  ],
+];
+
+const faqs = [
+  [
+    "Q1. Is Faith Engineering Works a blow moulding machine manufacturer in Noida and Meerut?",
+    "We are based in Delhi and supply and support machines directly to businesses in Noida, Meerut, Ghaziabad and across Uttar Pradesh. Being so close to western UP means you deal directly with the manufacturer.",
+  ],
+  [
+    "Q2. Why should I choose a Delhi-based manufacturer if my business is in UP?",
+    "Delhi's closeness to Noida, Ghaziabad and Meerut means faster delivery, quicker installation support and shorter response times for repairs and spare parts, compared to manufacturers located far away.",
+  ],
+  [
+    "Q3. What container sizes can your machines make?",
+    "Our machines produce containers from 100ml to 10 litres, from small cosmetic and pharma bottles to jerry cans and larger industrial containers.",
+  ],
+  [
+    "Q4. Can you customise a machine for my container design?",
+    "Yes. We configure the machine and mould according to your container size, shape and production volume. Share your sample or drawing and we will suggest the best setup.",
+  ],
+  [
+    "Q5. What support do you provide after installation?",
+    "We provide direct installation support, operator guidance and spare parts availability, backed by our Delhi facility being close by.",
+  ],
+  [
+    "Q6. Which plastic materials can your machines process?",
+    "Our machines process HDPE, PP and other commonly used plastics for bottles, jerry cans and industrial containers.",
+  ],
+  [
+    "Q7. Which industries in Uttar Pradesh use your machines?",
+    "Our machines are used in packaging and FMCG, edible oil and lubricant bottling, chemical and detergent packaging, and water and beverage container manufacturing.",
+  ],
+  [
+    "Q8. How can I get the price of a blow moulding machine?",
+    "Price depends on machine size, number of heads, stage type and features like Auto De-Flashing. Call us on +91 98715 80960 or send an enquiry and we will share a detailed quote.",
+  ],
+];
+
+const h2Class =
+  "text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900 leading-snug";
+const ctaClass =
+  "inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#850019] to-[#D20B19] px-5 py-3 text-sm font-bold text-white shadow-sm transition hover:shadow-md sm:text-base";
+const linkClass = "font-bold text-[#d90429] hover:underline";
+const tableClass =
+  "overflow-hidden rounded-md border border-gray-200 bg-white shadow-sm";
+
+// `plain` drops the bullet for items that already start with an emoji.
+function PointList({ items, ordered = false, plain = false }) {
+  const ListTag = ordered ? "ol" : "ul";
+  const listStyle = ordered
+    ? "list-decimal pl-6"
+    : plain
+      ? "list-none"
+      : "list-disc pl-6";
+  return (
+    <ListTag className={`space-y-3 text-gray-700 ${listStyle}`}>
+      {items.map(([title, desc]) => (
+        <li key={title}>
+          <strong className="text-gray-900">{title}</strong> {desc}
+        </li>
+      ))}
+    </ListTag>
+  );
+}
 
 export default function BlowMouldingMachineManufacturerInUttarPradesh() {
-  const specs = [
-    { label: "Blowing Capacity", value: "1 Ltr" },
-    { label: "Screw Diameter", value: "55 mm" },
-    { label: "Maximum Plasticizing Capacity", value: "30 Kg/Hr" },
-    { label: "Production Capacity", value: "10 Ton" },
-    { label: "Dry Cycle / Min", value: "20" },
-    { label: "Blowing Pressure (Mpa)", value: "0.8" },
-    { label: "Heating Zones", value: "5" },
-    { label: "Mould Opening Stroke", value: "200 mm" },
-    { label: "Max Container Dia", value: "125 mm" },
-    { label: "Country of Origin", value: "Made in India" },
-  ];
-
-  const whyMattersPoints = [
-    {
-      title: "Faster machine delivery",
-      desc: "— shorter transport distance means less time between order and installation.",
-    },
-    {
-      title: "Quicker installation support",
-      desc: "— our team can reach your facility in Noida, Meerut, or nearby UP locations without the delays that come with long-distance servicing.",
-    },
-    {
-      title: "Faster response for repairs and spare parts",
-      desc: "— when a machine needs attention, distance directly affects how quickly it gets resolved. A manufacturer based hours away by road responds faster than one located across the country.",
-    },
-  ];
-
-  const manufacturePoints = [
-    {
-      title: "Single Head, Double Head, and Triple Head",
-      desc: "machine configurations",
-    },
-    {
-      title: "Single Stage, Double Stage, and Accumulator Head",
-      desc: "options",
-    },
-    {
-      title: "Capacity range of 100ml to 10 litres",
-      desc: "",
-    },
-    {
-      title: "Auto De-Flashing systems",
-      desc: "for a clean, consistent finish",
-    },
-    {
-      title: "Machines suited for HDPE, PP",
-      desc: ", and other commonly processed plastics",
-    },
-  ];
-
-  const whyChoosePoints = [
-    {
-      title: "25+ years of manufacturing experience",
-      desc: "building machines in-house since 2000",
-    },
-    {
-      title: "Direct factory support",
-      desc: "— no middlemen between you and the people who built your machine",
-    },
-    {
-      title: "Customised configurations",
-      desc: "based on your container size and production volume",
-    },
-    {
-      title: "Quality checks at every manufacturing stage",
-      desc: ", so machines perform reliably from day one",
-    },
-  ];
-
-  const faqs = [
-    {
-      q: "Q1. Is Faith Engineering Works a blow moulding machine manufacturer in Noida and Meerut?",
-      a: "Faith Engineering Works is based in Delhi and works closely as a blow moulding machine manufacturer in Noida and a blow moulding machine manufacturer in Meerut, supplying and supporting machines directly for businesses in both cities and across Uttar Pradesh.",
-    },
-    {
-      q: "Q2. Why does it help to choose a Delhi-based manufacturer if my business is in UP?",
-      a: "Delhi’s proximity to western UP cities like Noida, Ghaziabad, and Meerut means faster machine delivery, quicker installation support, and shorter response times for repairs and spare parts compared to manufacturers located far away.",
-    },
-    {
-      q: "Q3. What capacity range of blow moulding machines does Faith Engineering Works offer?",
-      a: "Faith Engineering Works manufactures machines with capacities from 100ml to 10 litres, covering small bottles to large industrial containers.",
-    },
-    {
-      q: "Q4. Can Faith Engineering Works customise a machine for my specific container design?",
-      a: "Yes. Machines and moulds are configured according to your specific container size, shape, and production requirement, rather than offered only as fixed standard models.",
-    },
-    {
-      q: "Q5. As a blow moulding machine manufacturer in Noida or Meerut, what support does Faith Engineering Works provide after installation?",
-      a: "As a blow moulding machine manufacturer in Noida and Meerut, Faith Engineering Works provides direct installation support, operator guidance, and spare parts availability, backed by our Delhi facility being close by.",
-    },
-    {
-      q: "Q6. What materials can Faith Engineering Works' machines process?",
-      a: "Our machines are built to process HDPE, PP, and other commonly used plastics for manufacturing bottles, jerry cans, and industrial containers.",
-    },
-    {
-      q: "Q7. How long has Faith Engineering Works been manufacturing blow moulding machines?",
-      a: "Faith Engineering Works has been manufacturing blow moulding machines in-house since 2000, giving the company over 25 years of experience.",
-    },
-    {
-      q: "Q8. What industries in Uttar Pradesh use Faith Engineering Works' machines?",
-      a: "Common industries include packaging and FMCG, edible oil and lubricant bottling, chemical and detergent packaging, and water and beverage container manufacturing.",
-    },
-  ];
-
   return (
-    <main className="min-h-screen bg-[#fafafa] text-[#1c1c1c] text-[16px] lg:text-[18px] leading-relaxed font-sans pb-24">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 lg:pt-12 space-y-14 lg:space-y-20">
-        {/* SECTION 1: Top Hero & Specification Table */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start"
-        >
-          <div className="lg:col-span-6 space-y-5">
-            <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-serif font-bold text-gray-900 tracking-tight leading-tight">
-              Blow Moulding Machine Manufacturer in Uttar Pradesh
-            </h1>
-            <p className="text-gray-700">
-              Faith Engineering Works is a trusted{" "}
-              <Link
-                href="/blow-moulding-machine-manufacturer/"
-                className="text-[#d90429] font-bold no-underline transition-colors duration-200"
+    <main className="min-h-screen bg-[#fafafa] pb-24 font-sans text-[16px] leading-relaxed text-[#1c1c1c] lg:text-[18px]">
+      <div className="mx-auto max-w-6xl space-y-14 px-4 pt-8 sm:px-6 lg:space-y-20 lg:px-8 lg:pt-12">
+        {/* Hero */}
+        <section className="space-y-8 lg:space-y-10">
+          <h1 className="w-full font-serif text-3xl font-bold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-[42px]">
+            Blow Moulding Machine Manufacturer in Uttar Pradesh: Direct from
+            Delhi, Delivered Fast
+          </h1>
+          <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
+            <div className="space-y-5 lg:col-span-6">
+              <p className="text-gray-700">
+                Setting up or expanding plastic container production in Uttar
+                Pradesh? The machine matters, but so does how quickly you get it
+                and how fast help arrives when you need it.
+              </p>
+              <p className="text-gray-700">
+                Faith Engineering Works is a trusted blow moulding machine
+                manufacturer in Uttar Pradesh, supplying businesses in Noida,
+                Ghaziabad, Meerut and across the state. We have been building
+                machines in-house since 2000 at our Bawana Industrial Area
+                facility in Delhi, just next to western UP.
+              </p>
+              <p className="text-gray-700">
+                Our machines make bottles, jerry cans and containers from 100ml
+                to 10 litres, with Single, Double and Triple Head options and
+                Auto De-Flashing for a clean finish. Every machine is configured
+                for your product, not sold as a fixed standard model.
+              </p>
+              <p className="flex flex-wrap gap-x-3 gap-y-2 font-semibold text-gray-800">
+                <Link href="/contact-us" className={linkClass}>
+                  👉 Get a Free Quote
+                </Link>
+                <span aria-hidden="true">|</span>
+                <a href={PHONE_HREF} className={linkClass}>
+                  📞 Call +91 98715 80960
+                </a>
+                <span aria-hidden="true">|</span>
+                <a
+                  href={WHATSAPP_HREF}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClass}
+                >
+                  💬 WhatsApp Us Now
+                </a>
+              </p>
+            </div>
+
+            {/* Machine Image */}
+            <div className="flex items-center justify-center rounded-2xl bg-[#fdeee4]/60 p-4 shadow-inner sm:p-6 lg:col-span-6">
+              <div className="relative h-[320px] w-full sm:h-[420px] lg:h-[480px]">
+                <Image
+                  src="/other/b1.webp"
+                  alt="Blow Moulding Machine Manufacturer in Uttar Pradesh"
+                  fill
+                  priority
+                  className="object-contain"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Technical Specifications */}
+        <section className="space-y-5">
+          <h2 className={h2Class}>Technical Specifications (Sample Model)</h2>
+          <div className={tableClass}>
+            <table className="w-full border-collapse text-left">
+              <thead className="bg-gradient-to-r from-[#850019] to-[#B00020] text-white">
+                <tr>
+                  <th className="w-1/2 px-4 py-3 font-semibold">
+                    Specification
+                  </th>
+                  <th className="w-1/2 px-4 py-3 font-semibold">Details</th>
+                </tr>
+              </thead>
+              <tbody>
+                {specs.map(([label, value]) => (
+                  <tr
+                    key={label}
+                    className="border-b border-gray-200 last:border-b-0"
+                  >
+                    <td className="w-1/2 px-4 py-3 font-semibold text-gray-800">
+                      {label}
+                    </td>
+                    <td className="w-1/2 px-4 py-3 text-gray-700">{value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-700">
+            Need different specifications? We customise machines as per your
+            requirement.{" "}
+            <Link href="/contact-us" className={linkClass}>
+              Share your container size →
+            </Link>
+          </p>
+        </section>
+
+        {/* Delhi Advantage */}
+        <section className="space-y-5">
+          <h2 className={h2Class}>
+            Why a Delhi-Based Manufacturer Is an Advantage for UP Buyers
+          </h2>
+          <p className="text-gray-700">
+            Noida and Ghaziabad sit right next to Delhi, and Meerut is not far
+            behind. For UP businesses, this closeness gives you real benefits:
+          </p>
+          <PointList items={delhiAdvantages} plain />
+          <Link href="/contact-us" className={ctaClass}>
+            👉 Plan a Factory Visit or Get a Quote
+          </Link>
+        </section>
+
+        {/* Why Choose */}
+        <section className="space-y-5">
+          <h2 className={h2Class}>
+            Why UP Businesses Choose Faith Engineering Works
+          </h2>
+          <PointList items={whyChoose} />
+        </section>
+
+        {/* Machine Range */}
+        <section className="space-y-5">
+          <h2 className={h2Class}>Our Blow Moulding Machine Range</h2>
+          <div className={tableClass}>
+            <table className="w-full border-collapse text-left">
+              <thead className="bg-gradient-to-r from-[#850019] to-[#B00020] text-white">
+                <tr>
+                  <th className="w-1/2 px-4 py-3 font-semibold">
+                    Configuration
+                  </th>
+                  <th className="w-1/2 px-4 py-3 font-semibold">Best For</th>
+                </tr>
+              </thead>
+              <tbody>
+                {machineRange.map(([config, bestFor]) => (
+                  <tr
+                    key={config}
+                    className="border-b border-gray-200 last:border-b-0"
+                  >
+                    <td className="w-1/2 px-4 py-3 font-semibold text-gray-800">
+                      {config}
+                    </td>
+                    <td className="w-1/2 px-4 py-3 text-gray-700">{bestFor}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-700">
+            <strong className="text-gray-900">Capacity range:</strong> 100ml to
+            10 litres
+            <br />
+            <strong className="text-gray-900">Materials:</strong> HDPE, PP and
+            other commonly processed plastics
+          </p>
+          <div className="space-y-3">
+            <p className="font-bold text-gray-900">Popular models:</p>
+            <ul className="list-disc space-y-2 pl-6 text-gray-700">
+              {popularModels.map(([name, href]) => (
+                <li key={name}>
+                  <Link href={href} className={linkClass}>
+                    {name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <Link href="/products" className={ctaClass}>
+            👉 View All Machines
+          </Link>
+        </section>
+
+        {/* Service Areas & Industries */}
+        <section className="space-y-5">
+          <h2 className={h2Class}>
+            Serving Noida, Meerut, Ghaziabad & All of Uttar Pradesh
+          </h2>
+          <PointList items={serviceAreas} />
+          <p className="font-bold text-gray-900">Industries we serve:</p>
+          <ul className="list-disc space-y-2 pl-6 text-gray-700">
+            {industries.map((industry) => (
+              <li key={industry}>{industry}</li>
+            ))}
+          </ul>
+          <p className="text-gray-700">
+            Tell us what you want to manufacture, and we will help you choose
+            the right machine, mould and capacity before you invest.
+          </p>
+        </section>
+
+        {/* How to Order */}
+        <section className="space-y-5">
+          <h2 className={h2Class}>How to Order: 4 Simple Steps</h2>
+          <PointList items={orderSteps} ordered />
+          <Link href="/contact-us" className={ctaClass}>
+            👉 Start with a Free Consultation
+          </Link>
+        </section>
+
+        {/* FAQs */}
+        <section className="space-y-5">
+          <h2 className={h2Class}>Frequently Asked Questions</h2>
+          <div className="space-y-4">
+            {faqs.map(([question, answer]) => (
+              <div
+                key={question}
+                className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm"
               >
-                blow moulding machine manufacturer in Uttar Pradesh
-              </Link>
-              , manufacturing machines in-house from Delhi since 2000 and
-              supplying businesses across Noida, Meerut, and the wider state.
-              Our machines form hollow plastic containers — bottles, jerry cans,
-              and drums — by shaping heated plastic inside a mould using air
-              pressure. Available in Single Head, Double Head, and Triple Head
-              configurations with Auto De-Flashing, our machines are built for
-              consistent, large-volume production across packaging, chemical,
-              and edible oil industries, from 100ml to 10 litres.
-            </p>
-
-            {/* Specifications Table */}
-            <div className="overflow-hidden border border-gray-200 rounded-md shadow-sm bg-white mt-6">
-              <table className="w-full text-left border-collapse">
-                <tbody>
-                  {specs.map((item, index) => (
-                    <tr
-                      key={index}
-                      className={
-                        index !== specs.length - 1
-                          ? "border-b border-gray-200"
-                          : ""
-                      }
-                    >
-                      <td className="py-3 px-4 font-semibold text-gray-800 w-1/2">
-                        {item.label}
-                      </td>
-                      <td className="py-3 px-4 text-gray-700 w-1/2">
-                        {item.value}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-
-          {/* Machine Image */}
-          <div className="lg:col-span-6 bg-[#fdeee4]/60 p-4 sm:p-6 rounded-2xl flex items-center justify-center shadow-inner">
-            <div className="relative w-full h-[320px] sm:h-[420px] lg:h-[480px]">
-              <Image
-                src="/other/b1.webp"
-                alt="Blow Moulding Machine Manufacturer in Uttar Pradesh"
-                fill
-                priority
-                className="object-contain"
-              />
-            </div>
-          </div>
-        </motion.div>
-
-        {/* SECTION 2: Best Blow Moulding Machine Manufacturer in Uttar Pradesh — Faith Engineering Works */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="space-y-4"
-        >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900 leading-snug">
-            Best Blow Moulding Machine Manufacturer in Uttar Pradesh — Faith
-            Engineering Works
-          </h2>
-          <p className="text-gray-700">
-            If you’re looking for a reliable{" "}
-            <Link
-              href="/contact-us"
-              className="text-[#d90429] font-bold no-underline transition-colors duration-200"
-            >
-              blow moulding machine manufacturer in Uttar Pradesh
-            </Link>{" "}
-            — whether your business is in Noida, Meerut, Ghaziabad, or elsewhere
-            in the state — Faith Engineering Works supplies and supports blow
-            moulding machines from our manufacturing facility in Bawana
-            Industrial Area, Delhi. Being based just across the border from
-            western UP gives our clients in the region a real, practical
-            advantage: faster delivery, quicker installation support, and
-            shorter response times when something needs attention.
-          </p>
-        </motion.div>
-
-        {/* SECTION 3: Why a Delhi-Based Manufacturer Matters for UP Buyers */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="space-y-4"
-        >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900 leading-snug">
-            Why a Delhi-Based Manufacturer Matters for UP Buyers
-          </h2>
-          <p className="text-gray-700">
-            Uttar Pradesh, especially cities like Noida and Ghaziabad, sits
-            right next to Delhi — practically an extension of the same
-            industrial belt. Meerut is not far behind either. This proximity
-            isn’t just a location detail; it directly affects how a manufacturer
-            supports you:
-          </p>
-          <ul className="list-disc list-outside pl-6 space-y-2 text-gray-700">
-            {whyMattersPoints.map((item, idx) => (
-              <li key={idx}>
-                <strong>{item.title}</strong> {item.desc}
-              </li>
-            ))}
-          </ul>
-          <p className="text-gray-700 pt-1">
-            This is one of the most overlooked factors when businesses in UP
-            choose a{" "}
-            <span className="font-bold text-gray-900">
-              blow moulding machine manufacturer in Uttar Pradesh
-            </span>{" "}
-            — the machine itself matters, but so does how quickly help arrives
-            when you need it.
-          </p>
-        </motion.div>
-
-        {/* SECTION 4: What We Manufacture */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="space-y-4"
-        >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900">
-            What We Manufacture
-          </h2>
-          <p className="text-gray-700">
-            Faith Engineering Works has been manufacturing blow moulding
-            machines in-house since 2000, from our own facility in Delhi. Our
-            range includes:
-          </p>
-          <ul className="list-disc list-outside pl-6 space-y-2 text-gray-700">
-            {manufacturePoints.map((point, idx) => (
-              <li key={idx}>
-                <strong>{point.title}</strong> {point.desc}
-              </li>
-            ))}
-          </ul>
-          <p className="text-gray-700 pt-1">
-            Whether you’re producing small bottles for cosmetics and pharma or
-            large industrial containers like jerry cans and drums, our machines
-            are configured to your specific product — not sold as
-            one-size-fits-all models.
-          </p>
-        </motion.div>
-
-        {/* SECTION 5: Serving Businesses Across Uttar Pradesh */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="space-y-4"
-        >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900">
-            Serving Businesses Across Uttar Pradesh
-          </h2>
-          <p className="text-gray-700">
-            As a trusted blow moulding machine manufacturer in Uttar Pradesh and
-            neighbouring Delhi-NCR, Faith Engineering Works supplies and
-            supports machines for businesses across the state. As a{" "}
-            <Link
-              href="/"
-              className="text-[#d90429] font-bold no-underline transition-colors duration-200"
-            >
-              blow moulding machine manufacturer in Noida
-            </Link>
-            , we help packaging and FMCG businesses set up production quickly,
-            thanks to our short distance from the city. As a blow moulding
-            machine manufacturer in Meerut , we offer the same direct
-            installation and after-sales support, along with other industrial
-            areas throughout UP. Common industries we serve include packaging,
-            edible oil and lubricant bottling, chemical and detergent packaging,
-            and water container manufacturing.
-          </p>
-        </motion.div>
-
-        {/* SECTION 6: Why Choose Faith Engineering Works */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="space-y-4"
-        >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900">
-            Why Choose Faith Engineering Works
-          </h2>
-          <ul className="list-disc list-outside pl-6 space-y-2 text-gray-700">
-            {whyChoosePoints.map((item, idx) => (
-              <li key={idx}>
-                <strong>{item.title}</strong> {item.desc}
-              </li>
-            ))}
-          </ul>
-        </motion.div>
-
-        {/* SECTION 7: Get in Touch */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="space-y-4"
-        >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900">
-            Get in Touch
-          </h2>
-          <p className="text-gray-700">
-            Setting up a blow moulding machine manufacturing line in Uttar
-            Pradesh — including Noida, Meerut, or anywhere nearby? As a trusted
-            blow moulding machine manufacturer in Uttar Pradesh,{" "}
-            <Link
-              href="/contact-us"
-              className="text-[#d90429] font-bold no-underline transition-colors duration-200"
-            >
-              Faith Engineering Works
-            </Link>
-            , based in Delhi, offers direct manufacturing, installation, and
-            after-sales support with a location advantage that matters. Contact
-            us today to discuss your container size and production requirements.
-          </p>
-        </motion.div>
-
-        {/* SECTION 8: Frequently Asked Questions */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="space-y-6"
-        >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900">
-            Frequently Asked Questions
-          </h2>
-          <div className="space-y-6">
-            {faqs.map((faq, idx) => (
-              <div key={idx} className="space-y-1.5">
-                <h3 className="font-bold text-gray-900">{faq.q}</h3>
-                <p className="text-gray-700">{faq.a}</p>
+                <h3 className="font-bold text-gray-900">{question}</h3>
+                <p className="mt-2 text-gray-700">{answer}</p>
               </div>
             ))}
           </div>
-        </motion.div>
+        </section>
+
+        {/* Final CTA */}
+        <section className="space-y-5 rounded-2xl bg-gradient-to-r from-[#7D1A2A] via-[#8A1B2C] to-[#AE2720] p-6 text-white sm:p-10">
+          <h2 className="font-serif text-2xl font-bold leading-snug sm:text-3xl lg:text-4xl">
+            Ready to Start or Expand Your Plastic Container Production in Uttar
+            Pradesh?
+          </h2>
+          <p className="text-white/90">
+            Talk to our team today. Share your container size and production
+            target, and we will recommend the right machine with a clear
+            quotation.
+          </p>
+          <ul className="space-y-2 font-semibold">
+            <li>
+              📞 Call:{" "}
+              <a
+                href={PHONE_HREF}
+                className="underline-offset-4 hover:underline"
+              >
+                +91 98715 80960
+              </a>
+            </li>
+            <li>
+              💬 WhatsApp:{" "}
+              <a
+                href={WHATSAPP_HREF}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline-offset-4 hover:underline"
+              >
+                Chat Now
+              </a>
+            </li>
+            <li>
+              ✉️ Email:{" "}
+              <a
+                href="mailto:faithengineering4@gmail.com"
+                className="underline-offset-4 hover:underline"
+              >
+                faithengineering4@gmail.com
+              </a>
+            </li>
+          </ul>
+          <Link
+            href="/contact-us"
+            className="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-bold text-[#850019] shadow-sm transition hover:bg-[#F8D5C5] sm:text-base"
+          >
+            👉 Get Your Free Quote Now
+          </Link>
+          <p className="text-sm text-white/85">
+            Faith Engineering Works, Unit I: G-129, Sec.1, DSIIDC, Bawana
+            Industrial Area, New Delhi-110039
+          </p>
+        </section>
       </div>
     </main>
   );

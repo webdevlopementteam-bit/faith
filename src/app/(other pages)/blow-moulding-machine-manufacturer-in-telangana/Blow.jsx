@@ -1,407 +1,460 @@
-"use client"; // Required for Next.js App Router
-
-import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { motion } from "framer-motion";
+
+const PHONE_HREF = "tel:+919871580960";
+const WHATSAPP_HREF = "https://wa.me/919871580960";
+
+const specs = [
+  ["Blowing Capacity", "1 Ltr"],
+  ["Screw Diameter", "55 mm"],
+  ["Max. Plasticizing Capacity", "30 Kg/Hr"],
+  ["Dry Cycle / Min", "20"],
+  ["Blowing Pressure", "0.8 MPa"],
+  ["Heating Zones", "5"],
+  ["Mould Opening Stroke", "200 mm"],
+  ["Max. Container Diameter", "125 mm"],
+  ["Country of Origin", "Made in India"],
+];
+
+const whyChoose = [
+  [
+    "25+ years of manufacturing experience:",
+    "We have been building machines since 2000.",
+  ],
+  [
+    "100% in-house manufacturing:",
+    "You deal directly with the team that builds your machine. No middlemen, no reselling.",
+  ],
+  [
+    "Customised machines:",
+    "We configure the machine for your container size, shape and production volume.",
+  ],
+  [
+    "Quality checks at every stage:",
+    "Every machine is tested before dispatch, so it performs reliably from day one.",
+  ],
+  [
+    "Pan-India and global supply experience:",
+    "Shipping to Hyderabad and the rest of Telangana is a routine part of our work.",
+  ],
+  [
+    "Auto De-Flashing technology:",
+    "You get clean, finished containers without manual trimming, which saves labour and time.",
+  ],
+];
+
+const machineRange = [
+  ["Single Head", "Startups and low to medium production"],
+  ["Double Head", "Higher output with a balanced investment"],
+  ["Triple Head", "High-volume, large-scale production"],
+  ["Single Stage / Double Stage", "Choice of process based on your product"],
+  ["Accumulator Head", "Larger containers, jerry cans and drums"],
+  ["Auto De-Flashing", "Clean finish with lower manual labour"],
+];
+
+const popularModels = [
+  [
+    "1 Litre Single Head Single Stage Machine with V-Strip",
+    "/products/faith-1-liter-single-head-single-stage-blow-molding-machine-with-v-strip/",
+  ],
+  [
+    "5 Litre Single Head Single Stage Machine",
+    "/products/5-liter-single-head-single-stage-blow-molding-machine/",
+  ],
+  [
+    "250ml Double Stage Triple Head Machine",
+    "/products/250ml-double-stage-triple-head-blow-molding-machine/",
+  ],
+  [
+    "Accumulator Blow Moulding Machine",
+    "/products/accumulator-blow-moulding-machine-manufacturer/",
+  ],
+  [
+    "High-Speed Blow Moulding Machine",
+    "/products/high-speed-blow-molding-machine/",
+  ],
+];
+
+const industries = [
+  "Edible oil and lubricant packaging",
+  "Chemical, phenyl and detergent bottles",
+  "Cosmetics, personal care and pharma bottles",
+  "Water and beverage containers",
+  "Jerry cans and industrial containers",
+];
+
+const supportPoints = [
+  [
+    "Safe delivery:",
+    "We dispatch machines through trusted freight and logistics networks to Hyderabad and all districts of Telangana.",
+  ],
+  [
+    "Planned installation:",
+    "Our engineers visit your facility for installation and commissioning. The schedule is fixed in advance.",
+  ],
+  [
+    "Quick support:",
+    "Most issues are solved over a call or video with our engineering team. For hands-on problems, we arrange a site visit.",
+  ],
+  [
+    "Spare parts:",
+    "We build the machines ourselves, so we know exactly which parts you need and dispatch them quickly.",
+  ],
+];
+
+const orderSteps = [
+  [
+    "Share your requirement:",
+    "Tell us your container size, material and daily output.",
+  ],
+  [
+    "Get a recommendation and quote:",
+    "We suggest the right machine and send you a clear quotation.",
+  ],
+  [
+    "Manufacturing and testing:",
+    "Your machine is built and quality-checked at our Delhi facility.",
+  ],
+  [
+    "Delivery and installation:",
+    "We deliver to Telangana and set up your machine at your site.",
+  ],
+];
+
+const faqs = [
+  [
+    "Q1. Is Faith Engineering Works a blow moulding machine manufacturer for Telangana and Hyderabad?",
+    "Yes. We manufacture machines in-house in Delhi and supply them to businesses across Telangana, including Hyderabad. Delivery, installation and after-sales support are handled by our own team.",
+  ],
+  [
+    "Q2. Do you provide support in Hyderabad even though your factory is in Delhi?",
+    "Yes. We offer remote diagnosis over call or video, on-site visits for installation and repairs, and direct dispatch of spare parts. Distance does not reduce the support you get.",
+  ],
+  [
+    "Q3. What container sizes can your machines make?",
+    "Our machines produce containers from 100ml to 10 litres, from small cosmetic and pharma bottles to jerry cans and larger industrial containers.",
+  ],
+  [
+    "Q4. Can you customise a machine for my container design?",
+    "Yes. We configure the machine and mould according to your container size, shape and production volume. Send us your sample or drawing and we will suggest the best setup.",
+  ],
+  [
+    "Q5. Which plastic materials can your machines process?",
+    "Our machines process HDPE, PP and other commonly used plastics for bottles, jerry cans and industrial containers.",
+  ],
+  [
+    "Q6. How is the machine delivered from Delhi to Telangana?",
+    "We use the same freight and logistics networks we use for pan-India and international shipping. Delivery and installation are scheduled in advance, so you know the timeline.",
+  ],
+  [
+    "Q7. What is the difference between Single, Double and Triple Head machines?",
+    "The number of heads decides how many containers are produced in each cycle. Single Head suits startups and smaller runs. Double and Triple Head give higher output for larger production. We help you choose based on your target volume and budget.",
+  ],
+  [
+    "Q8. How can I get the price of a blow moulding machine?",
+    "Price depends on machine size, number of heads, stage type and features like Auto De-Flashing. Call us on +91 98715 80960 or send an enquiry and we will share a detailed quote.",
+  ],
+];
+
+const h2Class =
+  "text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900 leading-snug";
+const ctaClass =
+  "inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#850019] to-[#D20B19] px-5 py-3 text-sm font-bold text-white shadow-sm transition hover:shadow-md sm:text-base";
+const linkClass = "font-bold text-[#d90429] hover:underline";
+const tableClass =
+  "overflow-hidden rounded-md border border-gray-200 bg-white shadow-sm";
+
+function PointList({ items, ordered = false }) {
+  const ListTag = ordered ? "ol" : "ul";
+  return (
+    <ListTag
+      className={`space-y-3 pl-6 text-gray-700 ${ordered ? "list-decimal" : "list-disc"}`}
+    >
+      {items.map(([title, desc]) => (
+        <li key={title}>
+          <strong className="text-gray-900">{title}</strong> {desc}
+        </li>
+      ))}
+    </ListTag>
+  );
+}
 
 export default function BlowMouldingMachineManufacturerInTelangana() {
-  const specs = [
-    { label: "Blowing Capacity", value: "1 Ltr" },
-    { label: "Screw Diameter", value: "55 mm" },
-    { label: "Maximum Plasticizing Capacity", value: "30 Kg/Hr" },
-    { label: "Production Capacity", value: "10 Ton" },
-    { label: "Dry Cycle / Min", value: "20" },
-    { label: "Blowing Pressure (Mpa)", value: "0.8" },
-    { label: "Heating Zones", value: "5" },
-    { label: "Mould Opening Stroke", value: "200 mm" },
-    { label: "Max Container Dia", value: "125 mm" },
-    { label: "Country of Origin", value: "Made in India" },
-  ];
-
-  const supportPoints = [
-    {
-      title: "Machines are dispatched through established logistics networks",
-      desc: "— the same freight and transport systems used to ship machines across India (and internationally) handle delivery to Telangana, including Hyderabad.",
-    },
-    {
-      title: "Installation is planned, not improvised",
-      desc: "— our team travels to your facility for installation and commissioning, with the process scheduled in advance so there's no guesswork on either side.",
-    },
-    {
-      title:
-        "Ongoing support works through a mix of remote guidance and scheduled visits",
-      desc: "— many issues can be diagnosed and resolved over a call or video with our engineering team; for anything that needs hands-on attention, a visit is arranged.",
-    },
-    {
-      title: "Spare parts are shipped directly",
-      desc: "— since we manufacture in-house, we know exactly which parts your machine needs and can dispatch them without delay.",
-    },
-  ];
-
-  const manufacturePoints = [
-    {
-      title: "Single Head, Double Head, and Triple Head",
-      desc: "machine configurations",
-    },
-    {
-      title: "Single Stage, Double Stage, and Accumulator Head",
-      desc: "options",
-    },
-    {
-      title: "Capacity range of 100ml to 10 litres",
-      desc: "",
-    },
-    {
-      title: "Auto De-Flashing systems",
-      desc: "for a clean, consistent finish without manual trimming",
-    },
-    {
-      title: "Machines suited for HDPE, PP",
-      desc: ", and other commonly processed plastics",
-    },
-  ];
-
-  const whyChoosePoints = [
-    {
-      title: "25+ years of manufacturing experience",
-      desc: "building machines in-house since 2000",
-    },
-    {
-      title: "In-house manufacturing",
-      desc: "— direct access to the people who actually built your machine, regardless of your location",
-    },
-    {
-      title: "Customised configurations",
-      desc: "based on your container size and production volume",
-    },
-    {
-      title: "Quality checks at every manufacturing stage",
-      desc: ", so machines perform reliably from installation onward",
-    },
-    {
-      title: "Experience shipping and supporting machines beyond Delhi",
-      desc: ", including pan-India and international clients",
-    },
-  ];
-
-  const faqs = [
-    {
-      q: "Q1. Is Faith Engineering Works a blow moulding machine manufacturer in Telangana?",
-      a: "Faith Engineering Works manufactures machines in-house in Delhi and supplies and supports businesses across Telangana, including Hyderabad, through established logistics and installation processes.",
-    },
-    {
-      q: "Q2. Does Faith Engineering Works provide support for a blow moulding machine manufacturer in Hyderabad relationship, even though the factory is in Delhi?",
-      a: "Yes. Support is provided through a combination of remote diagnosis, scheduled on-site visits for installation and repairs, and direct spare parts dispatch, so distance does not limit the support clients in Hyderabad receive.",
-    },
-    {
-      q: "Q3. What capacity range of blow moulding machines does Faith Engineering Works offer?",
-      a: "Faith Engineering Works manufactures machines with capacities from 100ml to 10 litres, covering small bottles to large industrial containers.",
-    },
-    {
-      q: "Q4. Can Faith Engineering Works customise a machine for my specific container design in Telangana?",
-      a: "Yes. Machines and moulds are configured according to your specific container size, shape, and production requirement, regardless of your location.",
-    },
-    {
-      q: "Q5. How is a machine delivered from Delhi to Telangana or Hyderabad?",
-      a: "Machines are dispatched through established freight and logistics networks used for pan-India and international shipping, with delivery and installation scheduled in advance.",
-    },
-    {
-      q: "Q6. What materials can Faith Engineering Works' machines process?",
-      a: "Our machines are built to process HDPE, PP, and other commonly used plastics for manufacturing bottles, jerry cans, and industrial containers.",
-    },
-    {
-      q: "Q7. How long has Faith Engineering Works been manufacturing blow moulding machines?",
-      a: "Faith Engineering Works has been manufacturing blow moulding machines in-house since 2000, giving the company over 25 years of experience in this field.",
-    },
-  ];
-
   return (
-    <main className="min-h-screen bg-[#fafafa] text-[#1c1c1c] text-[16px] lg:text-[18px] leading-relaxed font-sans pb-24">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 lg:pt-12 space-y-14 lg:space-y-20">
-        {/* SECTION 1: Top Hero & Specification Table */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start"
-        >
-          <div className="lg:col-span-6 space-y-5">
-            <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-serif font-bold text-gray-900 tracking-tight leading-tight">
-              Blow Moulding Machine Manufacturer in Telangana
-            </h1>
-            <p className="text-gray-700">
-              Faith Engineering Works is the best{" "}
-              <Link
-                href="/"
-                className="text-[#d90429] font-bold no-underline transition-colors duration-200"
-              >
-                blow moulding machine manufacturer in Telangana
-              </Link>{" "}
-              and{" "}
-              <Link
-                href="/"
-                className="text-[#d90429] font-bold no-underline transition-colors duration-200"
-              >
-                blow moulding machine manufacturer in Hyderabad
-              </Link>
-              , manufacturing machines in-house from Delhi since 2000 and
-              supplying businesses across Hyderabad and the wider state. Our
-              machines form hollow plastic containers — bottles, jerry cans, and
-              drums — by shaping heated plastic inside a mould using air
-              pressure. Available in Single Head, Double Head, and Triple Head
-              configurations with Auto De-Flashing, our machines are built for
-              consistent, large-volume production across packaging, chemical,
-              and edible oil industries, from 100ml to 10 litres.
-            </p>
+    <main className="min-h-screen bg-[#fafafa] pb-24 font-sans text-[16px] leading-relaxed text-[#1c1c1c] lg:text-[18px]">
+      <div className="mx-auto max-w-6xl space-y-14 px-4 pt-8 sm:px-6 lg:space-y-20 lg:px-8 lg:pt-12">
+        {/* Hero */}
+        <section className="space-y-8 lg:space-y-10">
+          <h1 className="w-full font-serif text-3xl font-bold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-[42px]">
+            Blow Moulding Machine Manufacturer in Telangana: Built for Your
+            Production Needs
+          </h1>
+          <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
+            <div className="space-y-5 lg:col-span-6">
+              <p className="text-gray-700">
+                Starting or expanding a plastic container business in Telangana?
+                You need a machine that runs fast, wastes less material, and
+                keeps running for years.
+              </p>
+              <p className="text-gray-700">
+                Faith Engineering Works is a trusted blow moulding machine
+                manufacturer in Telangana and Hyderabad. We have been designing
+                and building machines in-house since 2000. Our machines produce
+                bottles, jerry cans and containers from 100ml to 10 litres, with
+                Single, Double and Triple Head options and an Auto De-Flashing
+                system for a clean finish.
+              </p>
+              <p className="text-gray-700">
+                Every machine is made to suit your product, container size and
+                daily output, not sold as a one-size-fits-all model.
+              </p>
+              <p className="flex flex-wrap gap-x-3 gap-y-2 font-semibold text-gray-800">
+                <Link href="/contact-us" className={linkClass}>
+                  👉 Get a Free Quote
+                </Link>
+                <span aria-hidden="true">|</span>
+                <a href={PHONE_HREF} className={linkClass}>
+                  📞 Call +91 98715 80960
+                </a>
+                <span aria-hidden="true">|</span>
+                <a
+                  href={WHATSAPP_HREF}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClass}
+                >
+                  💬 WhatsApp Us Now
+                </a>
+              </p>
+            </div>
 
-            {/* Specifications Table */}
-            <div className="overflow-hidden border border-gray-200 rounded-md shadow-sm bg-white mt-6">
-              <table className="w-full text-left border-collapse">
-                <tbody>
-                  {specs.map((item, index) => (
-                    <tr
-                      key={index}
-                      className={
-                        index !== specs.length - 1
-                          ? "border-b border-gray-200"
-                          : ""
-                      }
-                    >
-                      <td className="py-3 px-4 font-semibold text-gray-800 w-1/2">
-                        {item.label}
-                      </td>
-                      <td className="py-3 px-4 text-gray-700 w-1/2">
-                        {item.value}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
+            {/* Machine Image */}
+            <div className="flex items-center justify-center rounded-2xl bg-[#fdeee4]/60 p-4 shadow-inner sm:p-6 lg:col-span-6">
+              <div className="relative h-[320px] w-full sm:h-[420px] lg:h-[480px]">
+                <Image
+                  src="/other/b1.webp"
+                  alt="Blow Moulding Machine Manufacturer in Telangana"
+                  fill
+                  priority
+                  className="object-contain"
+                />
+              </div>
             </div>
           </div>
+        </section>
 
-          {/* Machine Image */}
-          <div className="lg:col-span-6 bg-[#fdeee4]/60 p-4 sm:p-6 rounded-2xl flex items-center justify-center shadow-inner">
-            <div className="relative w-full h-[320px] sm:h-[420px] lg:h-[480px]">
-              <Image
-                src="/other/b1.webp"
-                alt="Blow Moulding Machine Manufacturer in Telangana"
-                fill
-                priority
-                className="object-contain"
-              />
-            </div>
+        {/* Technical Specifications */}
+        <section className="space-y-5">
+          <h2 className={h2Class}>Technical Specifications (Sample Model)</h2>
+          <div className={tableClass}>
+            <table className="w-full border-collapse text-left">
+              <thead className="bg-gradient-to-r from-[#850019] to-[#B00020] text-white">
+                <tr>
+                  <th className="w-1/2 px-4 py-3 font-semibold">
+                    Specification
+                  </th>
+                  <th className="w-1/2 px-4 py-3 font-semibold">Details</th>
+                </tr>
+              </thead>
+              <tbody>
+                {specs.map(([label, value]) => (
+                  <tr
+                    key={label}
+                    className="border-b border-gray-200 last:border-b-0"
+                  >
+                    <td className="w-1/2 px-4 py-3 font-semibold text-gray-800">
+                      {label}
+                    </td>
+                    <td className="w-1/2 px-4 py-3 text-gray-700">{value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
-        </motion.div>
-
-        {/* SECTION 2: Best Blow Moulding Machine Manufacturer in Telangana — Faith Engineering Works */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="space-y-4"
-        >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900 leading-snug">
-            Best Blow Moulding Machine Manufacturer in Telangana — Faith
-            Engineering Works
-          </h2>
           <p className="text-gray-700">
-            Faith Engineering Works is a{" "}
-            <Link
-              href="/contact-us"
-              className="text-[#d90429] font-bold no-underline transition-colors duration-200"
-            >
-              blow moulding machine manufacturer in Telangana
+            Need different specifications? We customise machines as per your
+            requirement.{" "}
+            <Link href="/contact-us" className={linkClass}>
+              Tell us your container size →
             </Link>
-            , supplying and supporting businesses across the state — including
-            Hyderabad — from our in-house manufacturing facility in Delhi. If
-            you’re setting up or expanding plastic container production in
-            Telangana, this page explains what to expect from a manufacturer
-            based outside your state, and why that shouldn’t be a concern if the
-            manufacturer has the right systems in place.
           </p>
-        </motion.div>
+        </section>
 
-        {/* SECTION 3: “The Manufacturer Is in Delhi — What About Support in Telangana?” */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="space-y-4"
-        >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900 leading-snug">
-            “The Manufacturer Is in Delhi — What About Support in Telangana?”
+        {/* Why Choose */}
+        <section className="space-y-5">
+          <h2 className={h2Class}>
+            Why Telangana Businesses Choose Faith Engineering Works
+          </h2>
+          <PointList items={whyChoose} />
+          <Link href="/contact-us" className={ctaClass}>
+            👉 Request Your Custom Quote
+          </Link>
+        </section>
+
+        {/* Machine Range */}
+        <section className="space-y-5">
+          <h2 className={h2Class}>Our Blow Moulding Machine Range</h2>
+          <div className={tableClass}>
+            <table className="w-full border-collapse text-left">
+              <thead className="bg-gradient-to-r from-[#850019] to-[#B00020] text-white">
+                <tr>
+                  <th className="w-1/2 px-4 py-3 font-semibold">
+                    Configuration
+                  </th>
+                  <th className="w-1/2 px-4 py-3 font-semibold">Best For</th>
+                </tr>
+              </thead>
+              <tbody>
+                {machineRange.map(([config, bestFor]) => (
+                  <tr
+                    key={config}
+                    className="border-b border-gray-200 last:border-b-0"
+                  >
+                    <td className="w-1/2 px-4 py-3 font-semibold text-gray-800">
+                      {config}
+                    </td>
+                    <td className="w-1/2 px-4 py-3 text-gray-700">{bestFor}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-700">
+            <strong className="text-gray-900">Capacity range:</strong> 100ml to
+            10 litres
+            <br />
+            <strong className="text-gray-900">Materials:</strong> HDPE, PP and
+            other commonly processed plastics
+          </p>
+          <div className="space-y-3">
+            <p className="font-bold text-gray-900">Popular models:</p>
+            <ul className="list-disc space-y-2 pl-6 text-gray-700">
+              {popularModels.map(([name, href]) => (
+                <li key={name}>
+                  <Link href={href} className={linkClass}>
+                    {name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <Link href="/products" className={ctaClass}>
+            👉 View All Machines
+          </Link>
+        </section>
+
+        {/* Industries */}
+        <section className="space-y-5">
+          <h2 className={h2Class}>
+            Industries We Serve in Hyderabad & Telangana
           </h2>
           <p className="text-gray-700">
-            This is a fair question, and most manufacturer websites don’t answer
-            it honestly. Here’s how it actually works when you buy a machine
-            from a manufacturer based outside your state:
+            Our machines are used to make containers for:
           </p>
-          <ul className="list-disc list-outside pl-6 space-y-2 text-gray-700">
-            {supportPoints.map((item, idx) => (
-              <li key={idx}>
-                <strong>{item.title}</strong> {item.desc}
-              </li>
+          <ul className="list-disc space-y-2 pl-6 text-gray-700">
+            {industries.map((industry) => (
+              <li key={industry}>{industry}</li>
             ))}
           </ul>
-          <p className="text-gray-700 pt-1">
-            Distance affects logistics, not machine quality or support
-            commitment. What actually matters is whether the manufacturer has a
-            track record of supporting clients outside their home state — which
-            is where manufacturing history and communication matter more than
-            physical address.
+          <p className="text-gray-700">
+            Whatever you want to manufacture, we will help you choose the right
+            machine, mould and capacity before you invest.
           </p>
-        </motion.div>
+        </section>
 
-        {/* SECTION 4: About Faith Engineering Works */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="space-y-4"
-        >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900">
-            About Faith Engineering Works
+        {/* Support */}
+        <section className="space-y-5">
+          <h2 className={h2Class}>
+            "Your Factory Is in Delhi. What About Support in Telangana?"
           </h2>
           <p className="text-gray-700">
-            <Link
-              href="/"
-              className="text-[#d90429] font-bold no-underline transition-colors duration-200"
-            >
-              Faith Engineering Works
-            </Link>{" "}
-            has been manufacturing blow moulding machines in-house since 2000,
-            from our facility in Bawana Industrial Area, Delhi. We don’t
-            outsource or resell machines built elsewhere — every machine is
-            designed, built, and tested by our own team. We also supply machines
-            internationally through global export, which means shipping to any
-            Indian state, including Telangana, is a routine part of how we
-            operate.
+            It is a fair question, and here is how it works:
           </p>
-        </motion.div>
-
-        {/* SECTION 5: What We Manufacture */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="space-y-4"
-        >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900">
-            What We Manufacture
-          </h2>
-          <ul className="list-disc list-outside pl-6 space-y-2 text-gray-700">
-            {manufacturePoints.map((point, idx) => (
-              <li key={idx}>
-                <strong>{point.title}</strong> {point.desc}
-              </li>
-            ))}
-          </ul>
-          <p className="text-gray-700 pt-1">
-            Whether you’re producing small bottles for cosmetics and pharma, or
-            larger industrial containers like jerry cans and drums, machines are
-            configured to your specific product rather than sold as fixed
-            standard models.
-          </p>
-        </motion.div>
-
-        {/* SECTION 6: Serving Businesses in Telangana and Hyderabad */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="space-y-4"
-        >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900">
-            Serving Businesses in Telangana and Hyderabad
-          </h2>
+          <PointList items={supportPoints} />
           <p className="text-gray-700">
-            As a{" "}
-            <span className="font-bold text-gray-900">
-              blow moulding machine manufacturer in Hyderabad
-            </span>{" "}
-            and across Telangana, Faith Engineering Works supports businesses in
-            packaging, edible oil and lubricant bottling, chemical and detergent
-            packaging, and water container manufacturing. Whether your
-            production unit is in Hyderabad or elsewhere in Telangana, our team
-            works with you from the initial enquiry through installation and
-            after-sales support.
+            Distance only affects logistics. It does not affect machine quality
+            or the support you receive.
           </p>
-        </motion.div>
+        </section>
 
-        {/* SECTION 7: Why Choose Faith Engineering Works */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="space-y-4"
-        >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900">
-            Why Choose Faith Engineering Works
-          </h2>
-          <ul className="list-disc list-outside pl-6 space-y-2 text-gray-700">
-            {whyChoosePoints.map((item, idx) => (
-              <li key={idx}>
-                <strong>{item.title}</strong> {item.desc}
-              </li>
-            ))}
-          </ul>
-        </motion.div>
+        {/* How to Order */}
+        <section className="space-y-5">
+          <h2 className={h2Class}>How to Order: 4 Simple Steps</h2>
+          <PointList items={orderSteps} ordered />
+          <Link href="/contact-us" className={ctaClass}>
+            👉 Start with a Free Consultation
+          </Link>
+        </section>
 
-        {/* SECTION 8: Get in Touch */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="space-y-4"
-        >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900">
-            Get in Touch
-          </h2>
-          <p className="text-gray-700">
-            Looking for a reliable{" "}
-            <Link
-              href="/blow-moulding-machine-manufacturer/"
-              className="text-[#d90429] font-bold no-underline transition-colors duration-200"
-            >
-              blow moulding machine manufacturer in Telangana
-            </Link>{" "}
-            ? Faith Engineering Works manufactures machines in-house from Delhi
-            and has the logistics and support systems in place to serve clients
-            across the state effectively. Contact us to discuss your container
-            size and production requirements.
-          </p>
-        </motion.div>
-
-        {/* SECTION 9: Frequently Asked Questions */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="space-y-6"
-        >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-gray-900">
-            Frequently Asked Questions
-          </h2>
-          <div className="space-y-6">
-            {faqs.map((faq, idx) => (
-              <div key={idx} className="space-y-1.5">
-                <h3 className="font-bold text-gray-900">{faq.q}</h3>
-                <p className="text-gray-700">{faq.a}</p>
+        {/* FAQs */}
+        <section className="space-y-5">
+          <h2 className={h2Class}>Frequently Asked Questions (FAQs)</h2>
+          <div className="space-y-4">
+            {faqs.map(([question, answer]) => (
+              <div
+                key={question}
+                className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm"
+              >
+                <h3 className="font-bold text-gray-900">{question}</h3>
+                <p className="mt-2 text-gray-700">{answer}</p>
               </div>
             ))}
           </div>
-        </motion.div>
+        </section>
+
+        {/* Final CTA */}
+        <section className="space-y-5 rounded-2xl bg-gradient-to-r from-[#7D1A2A] via-[#8A1B2C] to-[#AE2720] p-6 text-white sm:p-10">
+          <h2 className="font-serif text-2xl font-bold leading-snug sm:text-3xl lg:text-4xl">
+            Ready to Start or Expand Your Plastic Container Production in
+            Telangana?
+          </h2>
+          <p className="text-white/90">
+            Talk to our team today. Share your container size and production
+            target, and we will recommend the right machine with a clear
+            quotation.
+          </p>
+          <ul className="space-y-2 font-semibold">
+            <li>
+              📞 Call:{" "}
+              <a
+                href={PHONE_HREF}
+                className="underline-offset-4 hover:underline"
+              >
+                +91 98715 80960
+              </a>
+            </li>
+            <li>
+              💬 WhatsApp:{" "}
+              <a
+                href={WHATSAPP_HREF}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline-offset-4 hover:underline"
+              >
+                Chat Now
+              </a>
+            </li>
+            <li>
+              ✉️ Email:{" "}
+              <a
+                href="mailto:faithengineering4@gmail.com"
+                className="underline-offset-4 hover:underline"
+              >
+                faithengineering4@gmail.com
+              </a>
+            </li>
+          </ul>
+          <Link
+            href="/contact-us"
+            className="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-bold text-[#850019] shadow-sm transition hover:bg-[#F8D5C5] sm:text-base"
+          >
+            👉 Get Your Free Quote Now
+          </Link>
+          <p className="text-sm text-white/85">
+            Faith Engineering Works, Unit I: G-129, Sec.1, DSIIDC, Bawana
+            Industrial Area, New Delhi-110039
+          </p>
+        </section>
       </div>
     </main>
   );

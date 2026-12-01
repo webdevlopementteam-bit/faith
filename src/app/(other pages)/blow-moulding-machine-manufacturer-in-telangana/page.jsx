@@ -2,12 +2,16 @@ import React from "react";
 import BlowMouldingMachineManufacturerInTelangana from "./Blow";
 
 export const metadata = {
-  title: "Best Blow Moulding Machine Manufacturer in Telangana",
+  title: "Blow Moulding Machine Manufacturer in Telangana | Faith",
   description:
-    "Faith Engineering Works — blow moulding machine manufacturer in Telangana, serving Hyderabad & beyond since 2000. Contact Us Today!",
+    "Looking for a blow moulding machine manufacturer in Telangana & Hyderabad? Faith Engineering Works builds 100ml–10L machines since 2000. Get a free quote today!",
   keywords: [
-    "Blow Moulding Machine Manufacturer in Telangana",
-    "Blow Moulding Machine Manufacturer in Hyderabad",
+    "blow moulding machine manufacturer in Telangana",
+    "blow moulding machine manufacturer in Hyderabad",
+    "blow moulding machine price in Hyderabad",
+    "HDPE bottle making machine",
+    "auto deflashing blow moulding machine",
+    "jerry can blow moulding machine",
   ],
 
   alternates: {

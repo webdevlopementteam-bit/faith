@@ -2,13 +2,21 @@ export const products = [
   {
     slug: "/auto-deflashing-blow-moulding-machine-manufacturer-in-telangana/",
     name: "Auto deflashing Blow Moulding Machine Manufacturer in Telangana",
-    // SEO optional hai. Koi field omit ya khaali string ho sakti hai.
+    // Page content lives in src/components/product-pages/AutoDeflashingTelangana.jsx
     seo: {
-      title:
-        "Buy Auto deflashing Blow Moulding Machine Manufacturer in Telangana",
+      title: "Auto Deflashing Blow Moulding Machine in Telangana | Faith",
       description:
-        "Faith Engineering Works — auto deflashing blow moulding machine manufacturer in Telangana, serving Hyderabad. In-house manufacturing since 2000.",
-      keywords: ["", ""],
+        "Auto deflashing blow moulding machine manufacturer in Telangana & Hyderabad. Model FEW1000H, 100–500ml, in-house since 2000. Get a free quote today!",
+      keywords: [
+        "auto deflashing blow moulding machine manufacturer in Telangana",
+        "auto deflashing blow moulding machine Hyderabad",
+        "triple head blow moulding machine",
+        "FEW1000H blow moulding machine",
+        "auto trimming blow moulding machine",
+        "500ml bottle blow moulding machine",
+        "HDPE bottle making machine Telangana",
+        "blow moulding machine price Hyderabad",
+      ],
       alternates: {
         canonical:
           "https://www.blowmouldmachinemanufacturer.com/products/auto-deflashing-blow-moulding-machine-manufacturer-in-telangana/",
@@ -16,689 +24,34 @@ export const products = [
     },
     category: "Blow Moulding Machines",
     images: ["/products/a1.webp", "/products/p1.webp"],
-    data: {
-      // Top right side content
-      sideContent: [
-        {
-          type: "p",
-          segments: [
-            {
-              text: "1 Litre Triple Head Single Stage With Auto De-Flashing (Model – FEW1000H) ",
-              bold: true,
-            },
-            {
-              text: "This is one of the superior quality FEW1000H Blow Moulding Machine in the industry. As a prominent Manufacturer, Exporter and Supplier of the ",
-            },
-            {
-              type: "link",
-              text: "Auto Deflashing Blow Moulding Machine Manufacturer in Telangana",
-              href: "/contact-us",
-            },
-            {
-              text: ", we ensure to provide machines with best technical specifications, Not just this, Blow Moulding Machines provided by us is also available at market competitive prices.",
-            },
-          ],
-        },
-        {
-          type: "table",
-          title: "SPECIFICATION DATA",
-          headers: [],
-          rows: [
-            ["Screw Diameter", "50 mm"],
-            ["Maximum Opening", "200 MM"],
-            ["Minimum Opening", "150 mm"],
-            ["Ratio", "21 L/D"],
-            ["Blowing Capacity", "100ml to 500ml"],
-            ["Mould Thickness", "200 mm"],
-            ["Mould Length", "340 mm"],
-            ["Mould Width", "225 mm"],
-            ["Dry Cycles/min", "15 Nos"],
-            ["Max Container Dia", "130 mm"],
-            ["Air Requirements", "12 CFM"],
-          ],
-        },
-        {
-          type: "table",
-          title: "ELECTRIC DATA",
-          headers: [],
-          rows: [
-            ["Extruder Motor", "7.4kw/7.5hp"],
-            ["Hydraulic Motor", "3.7kw/5hp"],
-            ["Oil Tank Capacity", "180Ltr."],
-            ["Heating Zone", "5 Nos."],
-            ["Heating Load", "12 to 14 kw"],
-            ["Blower Load", ".25kw/.18hp"],
-            ["No. of Blower", "2 Nos"],
-            ["Total Power Con. of M/C", "23-25 kw"],
-          ],
-        },
-        {
-          type: "table",
-          title: "DIMENSION & WEIGHT OF MACHINE",
-          headers: [],
-          rows: [
-            ["Machine Weight", "2000kg (Aprox.)"],
-            ["Machine Dimension LxWxD", '83" x 48" x 80"'],
-            ["Panel Weight", "120kg (Aprox.)"],
-            ["Panel Dimension LxWxD", '55" x 28" x 17"'],
-          ],
-        },
-      ],
-
-      // Bottom Detailed Description
-      descriptionData: [
-        {
-          type: "h2",
-          content:
-            "Buy Auto Deflashing Blow Moulding Machine Manufacturer in Telangana — Faith Engineering Works",
-        },
-        {
-          type: "p",
-          segments: [
-            {
-              text: "Faith Engineering Works is a leading ",
-            },
-            {
-              type: "link",
-              text: "auto deflashing blow moulding machine manufacturer in Telangana",
-              href: "/contact-us",
-            },
-            {
-              text: ", manufacturing machines in-house from our Delhi facility since 2000. We supply and support businesses across the state, including Hyderabad.",
-            },
-          ],
-        },
-        {
-          type: "h3",
-          content: "Why “Who Removes the Flash” Matters",
-        },
-        {
-          type: "p",
-          segments: [
-            {
-              text: "Flash is the extra plastic that escapes at a mould’s seams — usually along the base, handles, or edges. On a manual setup, a worker has to cut it off by hand after every single piece. On our machines, a cutting mechanism trims it automatically as part of the moulding cycle, so no one has to stand there doing it. Left untrimmed or poorly trimmed, flash causes weak seams, rough edges, and — for containers holding liquids or chemicals — a real risk of leaks.",
-            },
-          ],
-        },
-        {
-          type: "h3",
-          content: "How Our Auto Deflashing Process Works",
-        },
-        {
-          type: "list",
-          ordered: true,
-          items: [
-            "The container forms inside the mould, and excess plastic pushes out along the seam lines.",
-            "The mould opens with the flash still attached.",
-            "A cutting mechanism trims it automatically, timed exactly to the machine’s cycle.",
-            "The clean container moves on while the next piece starts forming.",
-            "The trimmed plastic is collected, often for reuse as raw material.",
-          ],
-        },
-        {
-          type: "h3",
-          content: "Manual Trimming vs. Auto Deflashing: A Direct Comparison",
-        },
-        {
-          type: "table",
-          headers: ["", "Manual Trimming", "Auto Deflashing"],
-          rows: [
-            [
-              "Who removes the flash",
-              "A worker, by hand, after each cycle",
-              "The machine, automatically, during the cycle",
-            ],
-            [
-              "Consistency",
-              "Varies by operator and time of day",
-              "Same result every cycle",
-            ],
-            [
-              "Labour needed",
-              "Dedicated workers per shift for trimming",
-              "No dedicated trimming labour needed",
-            ],
-            [
-              "Speed",
-              "Limited by how fast a person can trim",
-              "Matches the machine’s full production speed",
-            ],
-            [
-              "Waste plastic",
-              "Often discarded, uncollected",
-              "Can be collected and reused",
-            ],
-          ],
-        },
-        {
-          type: "p",
-          segments: [
-            {
-              text: "Over a single shift, this gap compounds. Over a year, it’s usually the difference that pays for the machine.",
-            },
-          ],
-        },
-        {
-          type: "h3",
-          content: "Technical Specifications",
-        },
-        {
-          type: "p",
-          segments: [
-            {
-              text: "As an ",
-            },
-            {
-              text: "auto deflashing blow moulding machine manufacturer in Telangana",
-              bold: true,
-            },
-            {
-              text: ", here’s what our machines are built with:",
-            },
-          ],
-        },
-        {
-          type: "table",
-          headers: [],
-          rows: [
-            ["Key feature", "Auto De-Flashing system built into the cycle"],
-            ["Capacity range", "100ml to 10 litres"],
-            ["Head types", "Single Head, Double Head, Triple Head"],
-            ["Stage types", "Single Stage, Double Stage, Accumulator Head"],
-            ["Material processed", "HDPE, PP, and other common plastics"],
-            [
-              "Manufacturing location",
-              "Bawana Industrial Area, Delhi (in-house)",
-            ],
-            ["Areas served", "Telangana, including Hyderabad"],
-          ],
-        },
-        {
-          type: "h3",
-          content: "Where This Matters Most: Industries in Telangana",
-        },
-        {
-          type: "p",
-          segments: [
-            {
-              text: "For ",
-            },
-            {
-              text: "chemical and detergent packaging",
-              bold: true,
-            },
-            {
-              text: ", an inconsistent seam is a leak risk, not just a cosmetic flaw. For ",
-            },
-            {
-              text: "edible oil and lubricant bottling",
-              bold: true,
-            },
-            {
-              text: ", high volumes make manual trimming labour costs add up fast. For ",
-            },
-            {
-              text: "Hyderabad’s pharmaceutical sector",
-              bold: true,
-            },
-            {
-              text: ", consistency isn’t optional — it’s expected. As an ",
-            },
-            {
-              type: "link",
-              text: "auto deflashing blow moulding machine manufacturer in Hyderabad",
-              href: "/",
-            },
-            {
-              text: ", we build machines with exactly these industries in mind.",
-            },
-          ],
-        },
-        {
-          type: "h3",
-          content:
-            "Manufacturing in Delhi, Genuinely Supporting Clients in Telangana",
-        },
-        {
-          type: "p",
-          segments: [
-            {
-              text: "Telangana is far from Delhi — no point pretending otherwise. Machines ship through the same freight networks we use for exports, installation is scheduled in advance with our team travelling to your facility, and troubleshooting starts with a call or video before any on-site visit is arranged. Distance changes the timeline. It doesn’t change how seriously we take fixing a problem.",
-            },
-          ],
-        },
-        {
-          type: "h3",
-          content: "Why Choose Faith Engineering Works",
-        },
-        {
-          type: "p",
-          segments: [
-            {
-              text: "Faith Engineering Works",
-              bold: true,
-            },
-            {
-              text: " is the best ",
-            },
-            {
-              text: "Auto deflashing Blow Moulding Machine Manufacturer in Hyderabad",
-              bold: true,
-            },
-            {
-              text: ", known for building machines that complete the entire cycle on their own — not machines that only look automatic on a brochure.",
-            },
-          ],
-        },
-        {
-          type: "list",
-          ordered: false,
-          items: [
-            "<strong>25+ years of experience</strong> — manufacturing blow moulding machines since 2000, with hands-on expertise in automatic trimming systems specifically.",
-            "<strong>In-house manufacturing</strong> — every machine is designed, built, and tested at our own facility in Delhi, not resold from someone else.",
-            "<strong>Verified track record</strong> — an active GST TrustSEAL profile on IndiaMART for over 15 years, with a 4.6-star rating from real client reviews.",
-            "<strong>Wide specification range</strong> — 100ml to 10 litres, across Single Head, Double Head, and Triple Head configurations.",
-          ],
-        },
-        {
-          type: "h3",
-          content: "Final Conclusion",
-        },
-        {
-          type: "p",
-          segments: [
-            {
-              text: "If the comparison table above matches a problem you’re already dealing with — trimming that’s slowing down your line or eating into labour costs — we’d rather talk through your container size and volume than send you a brochure. Faith Engineering Works has built ",
-            },
-            {
-              type: "link",
-              text: "Auto deflashing Blow Moulding Machine Manufacturer in Telangana",
-              href: "/contact-us",
-            },
-            {
-              text: " since 2000.",
-            },
-          ],
-        },
-        {
-          type: "h3",
-          content: "Frequently Asked Questions",
-        },
-        {
-          type: "faq",
-          items: [
-            {
-              question:
-                "Q1. Is Faith Engineering Works an auto deflashing blow moulding machine manufacturer in Telangana?",
-              answer:
-                "Yes. We manufacture machines with automatic trimming systems in-house in Delhi and support businesses across Telangana, including Hyderabad.",
-            },
-            {
-              question:
-                "Q2. How much does an auto deflashing blow moulding machine cost compared to a manual-trim machine?",
-              answer:
-                "Auto deflashing machines typically cost more upfront, but saved labour cost and consistent output often make up the difference within a year or two. Share your details for an accurate comparison.",
-            },
-            {
-              question:
-                "Q3. What is flash, and why does removing it automatically matter more at scale?",
-              answer:
-                "Flash is the excess plastic left at a mould’s seams. At higher volumes, the labour cost and inconsistency of manual trimming add up fast, which is where automatic trimming pays off.",
-            },
-            {
-              question:
-                "Q4. Does Faith Engineering Works serve Hyderabad specifically?",
-              answer:
-                "Yes. As an auto deflashing blow moulding machine manufacturer in Hyderabad, we provide manufacturing, delivery, and after-sales support directly to businesses in the city.",
-            },
-            {
-              question:
-                "Q5. What happens to the plastic that gets trimmed off?",
-              answer:
-                "It’s collected during the cycle and can often be reused as raw material, reducing overall material waste.",
-            },
-            {
-              question:
-                "Q6. How does delivery and support work between Delhi and Telangana?",
-              answer:
-                "Machines ship through the same freight networks used for our exports. Installation is scheduled in advance, and most issues are diagnosed remotely first.",
-            },
-            {
-              question:
-                "Q7. Can Faith Engineering Works customise a machine for my specific container design?",
-              answer:
-                "Yes. Machines and moulds are set up based on your container’s size, shape, and the exact points where flash forms.",
-            },
-            {
-              question:
-                "Q8. How can I check Faith Engineering Works’ track record independently?",
-              answer:
-                "Our GST TrustSEAL profile on IndiaMART has been active for over 15 years, with a 4.6-star rating from real client reviews.",
-            },
-          ],
-        },
-      ],
-    },
   },
   {
     slug: "/automatic-blow-moulding-machine-manufacturer-in-jharkhand/",
     name: "Automatic Blow Moulding Machine Manufacturer in Jharkhand",
-    // SEO optional hai. Koi field omit ya khaali string ho sakti hai.
+    // Page content lives in src/components/product-pages/AutomaticJharkhand.jsx
     seo: {
-      title:
-        "Best Automatic Blow Moulding Machine Manufacturer in Jharkhand | Faith Engineering Works",
+      title: "Automatic Blow Moulding Machine in Jharkhand | Faith",
       description:
-        "Faith Engineering Works — automatic blow moulding machine manufacturer in Jharkhand, serving Ranchi, Jamshedpur & Dhanbad. In-house since 2000.",
-      keywords: ["", ""],
+        "Automatic blow moulding machine manufacturer in Jharkhand: Ranchi, Jamshedpur & Dhanbad. 2L Double Head, 30 Kg/Hr, in-house since 2000. Get a free quote!",
+      keywords: [
+        "automatic blow moulding machine manufacturer in Jharkhand",
+        "2 litre double head blow moulding machine",
+        "fully automatic blow moulding machine",
+        "double head single stage blow moulding machine",
+        "HDPE bottle making machine Jharkhand",
+        "blow moulding machine in Ranchi",
+        "blow moulding machine in Jamshedpur",
+        "automatic blow moulding machine price",
+      ],
       alternates: {
         canonical:
           "https://www.blowmouldmachinemanufacturer.com/products/automatic-blow-moulding-machine-manufacturer-in-jharkhand/",
       },
     },
-
     category: "Blow Moulding Machines",
     images: [
       "/products/Automatic Blow Moulding Machine Manufacturer in Jharkhand.webp",
     ],
-    data: {
-      // Top right side content (image ke right side wala section)
-      sideContent: [
-        {
-          type: "p",
-          segments: [
-            {
-              text: "The 2 Liter Double Head Single Stage Blow Molding Machine is designed for efficient production of large plastic containers. As an ",
-            },
-            {
-              text: "automatic blow moulding machine manufacturer in Jharkhand",
-              bold: true,
-            },
-            {
-              text: ", we build this model with dual heads that enable simultaneous molding, significantly enhancing output and reducing cycle times. The single-stage process ensures quick heating and forming, resulting in consistent quality and uniform wall thickness. This machine is user-friendly and energy-efficient, minimizing material waste while maximizing production efficiency. Ideal for various industries, including packaging and automotive, it offers robust construction for durability and reliability, ensuring high-volume production of 2-liter containers.",
-            },
-          ],
-        },
-        {
-          type: "table",
-          title: "",
-          headers: [],
-          rows: [
-            ["Machine Type", "Extrusion Blow"],
-            ["Automation Grade", "Automatic"],
-            ["Blowing Capacity", "2 Ltrs"],
-            ["Type", "hdpe blow moulding machine"],
-            ["Maximum Plasticizing Capacity", "30 Kg/Hr"],
-            ["Machine Structure", "Vertical"],
-            ["No of Stations", "Single Station"],
-            ["No of Cavities", "Double Cavity"],
-          ],
-        },
-      ],
-
-      // Bottom Detailed Description
-      descriptionData: [
-        {
-          type: "h2",
-          content:
-            "Automatic Blow Moulding Machine Manufacturer in Jharkhand — Faith Engineering Works",
-        },
-        {
-          type: "p",
-          segments: [
-            {
-              text: "Faith Engineering Works is a leading ",
-            },
-            {
-              type: "link",
-              text: "automatic blow moulding machine manufacturer in Jharkhand",
-              href: "/contact-us",
-            },
-            {
-              text: ", with over 25 years of hands-on experience building blow moulding machines from our Delhi facility. Businesses across Ranchi, Jamshedpur, and Dhanbad rely on us for machines that complete the entire moulding cycle on their own, without a worker trimming flash by hand at any point.",
-            },
-          ],
-        },
-        {
-          type: "h3",
-          content: "What “Automatic” Should Actually Mean",
-        },
-        {
-          type: "p",
-          segments: [
-            {
-              text: "Many machines are sold as “automatic” even when a worker still has to trim flash or load material by hand. A machine is only fully automatic when the whole cycle — melting, forming, blowing, cooling, and trimming — runs without a person stepping in. That’s the standard we build to.",
-            },
-          ],
-        },
-        {
-          type: "h3",
-          content: "How an Automatic Blow Moulding Machine Works",
-        },
-        {
-          type: "list",
-          ordered: true,
-          items: [
-            "Plastic is melted inside the machine.",
-            "The melted plastic is pushed out as a hollow tube, called a parison.",
-            "The tube is placed inside a mould shaped like the final container.",
-            "Air is blown in, shaping the plastic against the mould walls.",
-            "The plastic cools, the mould opens, the container is ejected, and excess plastic is trimmed automatically.",
-          ],
-        },
-        {
-          type: "h3",
-          content: "Semi-Automatic vs. Fully Automatic: A Direct Comparison",
-        },
-        {
-          type: "table",
-          headers: ["", "Semi-Automatic", "Fully Automatic"],
-          rows: [
-            [
-              "Trimming",
-              "Done by hand after each cycle",
-              "Done automatically, built into the cycle",
-            ],
-            [
-              "Labour needed",
-              "At least one worker per shift for trimming",
-              "No dedicated trimming labour",
-            ],
-            [
-              "Output consistency",
-              "Varies with operator fatigue",
-              "Same result, cycle after cycle",
-            ],
-            [
-              "Production speed",
-              "Limited by manual steps",
-              "Runs at the machine’s full cycle speed",
-            ],
-            [
-              "Long-term cost",
-              "Ongoing labour cost adds up",
-              "Lower running cost over time",
-            ],
-          ],
-        },
-        {
-          type: "p",
-          segments: [
-            {
-              text: "This is the gap that decides whether “automatic” on a brochure actually saves you money, or just sounds better than it works.",
-            },
-          ],
-        },
-        {
-          type: "h3",
-          content: "Specifications",
-        },
-        {
-          type: "p",
-          segments: [
-            {
-              text: "As an ",
-            },
-            {
-              text: "automatic blow moulding machine manufacturer in Jharkhand",
-              bold: true,
-            },
-            {
-              text: ", here’s what our machines are built with:",
-            },
-          ],
-        },
-        {
-          type: "table",
-          headers: [],
-          rows: [
-            ["Automation level", "Fully automatic, including Auto De-Flashing"],
-            ["Capacity range", "100ml to 10 litres"],
-            ["Head types", "Single Head, Double Head, Triple Head"],
-            ["Stage types", "Single Stage, Double Stage, Accumulator Head"],
-            ["Material processed", "HDPE, PP, and other common plastics"],
-            [
-              "Manufacturing location",
-              "Bawana Industrial Area, Delhi (in-house)",
-            ],
-            [
-              "Areas served",
-              "Jharkhand, including Ranchi, Jamshedpur, and Dhanbad",
-            ],
-          ],
-        },
-        {
-          type: "h3",
-          content: "Where This Matters in Jharkhand",
-        },
-        {
-          type: "p",
-          segments: [
-            {
-              text: "As an ",
-            },
-            {
-              type: "link",
-              text: "automatic blow moulding machine manufacturer in Jharkhand",
-              href: "/contact-us",
-            },
-            {
-              text: ", we work closely with Ranchi, Jamshedpur, and Dhanbad’s strong base of steel, mining, and heavy industry. Businesses here rely on containers for lubricants, chemicals, and industrial packaging — products where a consistent, automatically trimmed seam matters more than in lighter applications. Full automation also helps when hiring skilled labour is harder than scaling up production.",
-            },
-          ],
-        },
-        {
-          type: "h3",
-          content:
-            "Manufacturing in Delhi, Genuinely Supporting Clients in Jharkhand",
-        },
-        {
-          type: "p",
-          segments: [
-            {
-              text: "Jharkhand is far from Delhi, and we won’t pretend otherwise. Machines ship through the same freight networks we use for exports. Installation is scheduled in advance, with our team travelling to your facility. If something goes wrong, we start by diagnosing it over a call or video, and only send someone on-site if that’s genuinely needed. Distance changes the timeline. It doesn’t change how seriously we take fixing a problem.",
-            },
-          ],
-        },
-        {
-          type: "h3",
-          content: "Why Choose Faith Engineering Works",
-        },
-        {
-          type: "list",
-          ordered: false,
-          items: [
-            "<strong>25+ years of experience</strong> — manufacturing blow moulding machines since 2000, with hands-on expertise in full automation specifically.",
-            "<strong>In-house manufacturing</strong> — every machine is designed, built, and tested at our own facility in Delhi, not resold from someone else",
-            "<strong>Genuinely fully automatic</strong> — Auto De-Flashing is built into the cycle, not added as an afterthought",
-            "<strong>Verified track record</strong> — an active GST TrustSEAL profile on IndiaMART for over 15 years, with a 4.6-star rating from real client reviews",
-          ],
-        },
-        {
-          type: "h3",
-          content: "Get in Touch",
-        },
-        {
-          type: "p",
-          segments: [
-            {
-              text: "Looking for a genuine ",
-            },
-            {
-              text: "automatic blow moulding machine manufacturer in Jharkhand",
-              bold: true,
-            },
-            {
-              text: "? ",
-            },
-            {
-              type: "link",
-              text: "Faith Engineering Works",
-              href: "/contact-us",
-            },
-            {
-              text: " has built fully automatic machines in-house from Delhi since 2000. Share your container size and production needs, and we’ll recommend a machine that actually fits.",
-            },
-          ],
-        },
-        {
-          type: "h3",
-          content: "Frequently Asked Questions",
-        },
-        {
-          type: "faq",
-          items: [
-            {
-              question:
-                "Q1. Is Faith Engineering Works an automatic blow moulding machine manufacturer in Jharkhand?",
-              answer:
-                "Yes. We manufacture fully automatic machines in-house in Delhi and support businesses across Jharkhand, including Ranchi, Jamshedpur, and Dhanbad.",
-            },
-            {
-              question:
-                "Q2. What is the difference between semi-automatic and fully automatic blow moulding machines?",
-              answer:
-                "A semi-automatic machine still needs a worker for steps like trimming flash or loading material. A fully automatic machine completes the entire cycle — melting, forming, blowing, cooling, and trimming — without manual intervention.",
-            },
-            {
-              question:
-                "Q3. How much does a fully automatic blow moulding machine cost?",
-              answer:
-                "Cost depends on capacity, head configuration, and automation features like Auto De-Flashing. Share your container size and expected output for an accurate quote rather than a generic figure.",
-            },
-            {
-              question:
-                "Q4. How do I choose the best automatic blow moulding machine manufacturer?",
-              answer:
-                "Check whether they manufacture in-house or resell, ask what after-sales support actually looks like, and verify their track record independently — for example, through IndiaMART — rather than relying only on their own website’s claims.",
-            },
-            {
-              question:
-                "Q5. Should I buy a new automatic machine or consider a second-hand one?",
-              answer:
-                "A second-hand machine may look cheaper upfront, but you can’t verify its automation history or how much life is left in its parts. A new, in-house-manufactured machine comes with a clear warranty and direct manufacturer support.",
-            },
-            {
-              question:
-                "Q6. How much power does a fully automatic blow moulding machine consume?",
-              answer:
-                "Power consumption depends on machine size, head configuration, and container capacity. Larger, multi-head machines generally draw more power than smaller single-head models. We can give you a specific estimate for your configuration.",
-            },
-            {
-              question:
-                "Q7. Does Faith Engineering Works serve Jamshedpur and Dhanbad specifically?",
-              answer:
-                "Yes. We support automatic blow moulding machine buyers across Jharkhand, including Ranchi, Jamshedpur, and Dhanbad.",
-            },
-            {
-              question:
-                "Q8. What ongoing maintenance does a fully automatic blow moulding machine need?",
-              answer:
-                "Regular checks on the automatic trimming mechanism, parison control, and mould alignment are the main recurring maintenance points. Since we built the machine, we can guide you directly on what to check and when.",
-            },
-          ],
-        },
-      ],
-    },
   },
   {
     slug: "/auto-deflashing-blow-moulding-machine-manufacturer-in-uttar-pradesh/",
@@ -6713,7 +6066,9 @@ export const products = [
         {
           type: "p",
           segments: [
-            { text: "Designed to support different production requirements, our " },
+            {
+              text: "Designed to support different production requirements, our ",
+            },
             { text: "Plastic Blow Moulding Machines", bold: true },
             {
               text: " are suitable for manufacturers looking for consistent output, efficient operations, and practical production solutions. Whether you are setting up a new manufacturing unit or expanding an existing facility, Faith Engineering Works offers machine solutions according to your product specifications and production needs.",
@@ -6912,7 +6267,8 @@ export const products = [
         },
         {
           type: "h2",
-          content: "Get the Right Plastic Blow Moulding Machine for Your Business",
+          content:
+            "Get the Right Plastic Blow Moulding Machine for Your Business",
         },
         {
           type: "p",

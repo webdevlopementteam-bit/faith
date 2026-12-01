@@ -2,10 +2,19 @@ import React from "react";
 import HDPEBlowMoldingMachine from "./Hdpe";
 
 export const metadata = {
-  title: "Best HDPE Blow Moulding Machine Manufacturer in Jharkhand",
+  title: "HDPE Blow Moulding Machine Manufacturer in Jharkhand | Faith",
   description:
-    "Faith Engineering Works — HDPE blow moulding machine manufacturer in Jharkhand since 2000. Serving Ranchi, Jamshedpur & Dhanbad. 25+ years experience.",
-  keywords: ["", ""],
+    "HDPE blow moulding machine manufacturer in Jharkhand: Ranchi, Jamshedpur & Dhanbad. In-house since 2000, 100ml–10L, drums & jerry cans. Get a free quote!",
+  keywords: [
+    "HDPE blow moulding machine manufacturer in Jharkhand",
+    "HDPE blow moulding machine in Ranchi",
+    "HDPE blow moulding machine in Jamshedpur",
+    "HDPE drum making machine",
+    "jerry can blow moulding machine Jharkhand",
+    "HDPE bottle making machine",
+    "auto deflashing blow moulding machine",
+    "plastic blow moulding machine Jharkhand",
+  ],
 
   alternates: {
     canonical:

@@ -2,13 +2,18 @@ import React from "react";
 import BlowMouldingMachineManufacturerInUttarPradesh from "./Blow";
 
 export const metadata = {
-  title: "Best Blow Moulding Machine Manufacturer in Uttar Pradesh",
+  title: "Blow Moulding Machine Manufacturer in Uttar Pradesh | Faith",
   description:
-    "Faith Engineering Works supplies blow moulding machines across Uttar Pradesh, including Noida & Meerut, with fast delivery. Contact Us Today.",
+    "Blow moulding machine manufacturer in Uttar Pradesh, Noida & Meerut. Direct from Delhi factory, fast delivery & quick support. Get a free quote today!",
   keywords: [
-    "Blow Moulding Machine Manufacturer in Uttar Pradesh",
-    "Blow Moulding Machine Manufacturer in Noida",
-    "Blow Moulding Machine Manufacturer in Meerut",
+    "blow moulding machine manufacturer in Uttar Pradesh",
+    "blow moulding machine manufacturer in Noida",
+    "blow moulding machine manufacturer in Meerut",
+    "blow moulding machine in Ghaziabad",
+    "HDPE bottle making machine UP",
+    "auto deflashing blow moulding machine",
+    "jerry can blow moulding machine",
+    "blow moulding machine price in Noida",
   ],
 
   alternates: {

@@ -5,8 +5,19 @@ import { notFound } from "next/navigation";
 import { products } from "@/lib/data.js";
 import ProductDetailView from "@/components/ProductDetailView";
 import CategoryPageView from "@/components/CategoryPageView";
+import AutoDeflashingTelangana from "@/components/product-pages/AutoDeflashingTelangana";
+import AutomaticJharkhand from "@/components/product-pages/AutomaticJharkhand";
 
 const SITE_URL = "https://www.blowmouldmachinemanufacturer.com";
+
+// Products whose page is a hand-written layout instead of the data-driven view.
+// SEO still comes from the product's `seo` entry in data.js.
+const customProductPages = {
+  "auto-deflashing-blow-moulding-machine-manufacturer-in-telangana":
+    AutoDeflashingTelangana,
+  "automatic-blow-moulding-machine-manufacturer-in-jharkhand":
+    AutomaticJharkhand,
+};
 
 const getCleanSlug = (slug = "") => {
   try {
@@ -115,6 +126,9 @@ async function ProductContent({ paramsPromise }) {
   const product = getProductBySlug(resolvedParams?.slug);
 
   if (!product) notFound();
+
+  const CustomPage = customProductPages[getCleanSlug(product.slug)];
+  if (CustomPage) return <CustomPage product={product} />;
 
   const faqSchema = getFaqSchema(product);
 
