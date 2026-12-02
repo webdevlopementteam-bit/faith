@@ -280,12 +280,14 @@ export default function HDPEBlowMoldingMachineUttarakhand() {
                 loosely adjusted from a generic plastic setup.
               </p>
               <p className="text-gray-700">
-                Faith Engineering Works is a trusted HDPE blow moulding machine
-                manufacturer in Uttarakhand, supplying and supporting businesses
-                in Haridwar, Rudrapur, Dehradun and across the state. We have
-                been building every machine in-house since 2000 at our Bawana
-                Industrial Area facility in Delhi, a short road journey from
-                Uttarakhand.
+                Faith Engineering Works is a trusted{" "}
+                <Link href="/contact-us" className={linkClass}>
+                  HDPE blow moulding machine manufacturer in Uttarakhand
+                </Link>
+                , supplying and supporting businesses in Haridwar, Rudrapur,
+                Dehradun and across the state. We have been building every
+                machine in-house since 2000 at our Bawana Industrial Area
+                facility in Delhi, a short road journey from Uttarakhand.
               </p>
               <p className="text-gray-700">
                 Our machines produce containers from 100ml to 10 litres, with
@@ -367,9 +369,13 @@ export default function HDPEBlowMoldingMachineUttarakhand() {
             Real Manufacturer vs. Trader: What to Check Before You Buy
           </h2>
           <p className="text-gray-700">
-            An HDPE blow moulding machine manufacturer designs, builds and tests
-            machines specifically for making HDPE containers. A trader simply
-            sells a generic plastic machine and calls it suitable for HDPE.
+            An{" "}
+            <strong className="text-gray-900">
+              HDPE blow moulding machine manufacturer
+            </strong>{" "}
+            designs, builds and tests machines specifically for making HDPE
+            containers. A trader simply sells a generic plastic machine and
+            calls it suitable for HDPE.
           </p>
           <p className="text-gray-700">
             The difference matters because HDPE melts and cools differently from
@@ -442,7 +448,11 @@ export default function HDPEBlowMoldingMachineUttarakhand() {
           <PointList items={industries} />
           <p className="text-gray-700">
             Tell us what you want to manufacture, and we will help you choose
-            the right machine, mould and capacity before you invest.
+            the{" "}
+            <Link href="/products" className={linkClass}>
+              right machine
+            </Link>
+            , mould and capacity before you invest.
           </p>
         </section>
 

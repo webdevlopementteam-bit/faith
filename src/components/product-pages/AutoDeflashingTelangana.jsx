@@ -323,12 +323,19 @@ export default function AutoDeflashingTelangana({ product }) {
                 cycle, so no one has to stand there with a blade.
               </p>
               <p className="text-gray-700">
-                Faith Engineering Works is an auto deflashing blow moulding
-                machine manufacturer in Telangana, supplying and supporting
-                businesses in Hyderabad and across the state. We are a
-                manufacturer and exporter, building every machine in-house at
-                our Delhi facility since 2000. The FEW1000H is a Triple Head
-                machine built for consistent, high-volume production of small
+                Faith Engineering Works is an{" "}
+                <Link href="/contact-us" className={linkClass}>
+                  auto deflashing blow moulding machine manufacturer in
+                  Telangana
+                </Link>
+                , supplying and supporting businesses in Hyderabad and across
+                the state. We are a manufacturer and exporter, building every
+                machine in-house at our Delhi facility since 2000. The FEW1000H
+                is a{" "}
+                <Link href="/products" className={linkClass}>
+                  Triple Head machine
+                </Link>{" "}
+                built for consistent, high-volume production of small
                 containers.
               </p>
               <p className="flex flex-wrap gap-x-3 gap-y-2 font-semibold text-gray-800">
@@ -444,8 +451,11 @@ export default function AutoDeflashingTelangana({ product }) {
           </h2>
           <PointList items={industries} />
           <p className="text-gray-700">
-            As an auto deflashing blow moulding machine manufacturer in
-            Hyderabad, we build machines with exactly these industries in mind.
+            As an{" "}
+            <strong className="text-gray-900">
+              auto deflashing blow moulding machine manufacturer in Hyderabad
+            </strong>
+            , we build machines with exactly these industries in mind.
           </p>
         </section>
 

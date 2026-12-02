@@ -286,17 +286,22 @@ export default function HDPEBlowMoldingMachineUttarPradesh() {
                 machine was never properly set up for HDPE.
               </p>
               <p className="text-gray-700">
-                Faith Engineering Works is an HDPE blow moulding machine
-                manufacturer in Uttar Pradesh, supplying and supporting
-                businesses in Noida, Meerut, Ghaziabad and across the state. We
-                have been building every machine in-house since 2000 at our
-                Bawana Industrial Area facility in Delhi, with HDPE's parison
-                control tuned right from the start, not fixed after the fact.
+                Faith Engineering Works is an{" "}
+                <Link href="/contact-us" className={linkClass}>
+                  HDPE blow moulding machine manufacturer in Uttar Pradesh
+                </Link>
+                , supplying and supporting businesses in Noida, Meerut,
+                Ghaziabad and across the state. We have been building every
+                machine in-house since 2000 at our Bawana Industrial Area
+                facility in Delhi, with HDPE's parison control tuned right from
+                the start, not fixed after the fact.
               </p>
               <p className="text-gray-700">
-                Our machines produce containers from 100ml to 10 litres, with
-                Single, Double and Triple Head options and Auto De-Flashing for
-                a clean finish.
+                Our machines produce containers from 100ml to 10 litres, with{" "}
+                <Link href="/products" className={linkClass}>
+                  Single, Double and Triple Head options
+                </Link>{" "}
+                and Auto De-Flashing for a clean finish.
               </p>
               <p className="flex flex-wrap gap-x-3 gap-y-2 font-semibold text-gray-800">
                 <Link href="/contact-us" className={linkClass}>
@@ -447,8 +452,11 @@ export default function HDPEBlowMoldingMachineUttarPradesh() {
           <p className="text-gray-700">
             What connects these industries is a product that must hold up over
             time: sitting in storage, surviving transport or resisting what it
-            is filled with. That is where HDPE's chemical resistance and
-            durability matter most.
+            is filled with. That is where{" "}
+            <strong className="text-gray-900">
+              HDPE's chemical resistance and durability
+            </strong>{" "}
+            matter most.
           </p>
         </section>
 

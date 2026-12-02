@@ -276,18 +276,23 @@ export default function HDPEBlowMoldingMachine() {
                 HDPE, not one loosely adjusted from a generic plastic setup.
               </p>
               <p className="text-gray-700">
-                Faith Engineering Works is a trusted HDPE blow moulding machine
-                manufacturer in Jharkhand, supplying and supporting businesses
-                in Ranchi, Jamshedpur, Dhanbad and across the state. We have
-                been building every machine in-house since 2000 at our Bawana
-                Industrial Area facility in Delhi. We do not resell machines
-                made by others.
+                Faith Engineering Works is a trusted{" "}
+                <Link href="/contact-us" className={linkClass}>
+                  HDPE blow moulding machine manufacturer in Jharkhand
+                </Link>
+                , supplying and supporting businesses in Ranchi, Jamshedpur,
+                Dhanbad and across the state. We have been building every
+                machine in-house since 2000 at our Bawana Industrial Area
+                facility in Delhi. We do not resell machines made by others.
               </p>
               <p className="text-gray-700">
-                Our machines produce containers from 100ml to 10 litres, with
-                Single, Double and Triple Head options and Auto De-Flashing for
-                a clean finish. Each machine is configured around your
-                container, not sold as a fixed standard model.
+                Our machines produce containers from 100ml to 10 litres, with{" "}
+                <strong className="text-gray-900">
+                  Single, Double and Triple Head options
+                </strong>{" "}
+                and Auto De-Flashing for a clean finish. Each machine is
+                configured around your container, not sold as a fixed standard
+                model.
               </p>
               <p className="flex flex-wrap gap-x-3 gap-y-2 font-semibold text-gray-800">
                 <Link href="/contact-us" className={linkClass}>
@@ -432,7 +437,11 @@ export default function HDPEBlowMoldingMachine() {
           <PointList items={industries} />
           <p className="text-gray-700">
             Tell us what you want to manufacture, and we will help you choose
-            the right machine, mould and capacity before you invest.
+            the{" "}
+            <Link href="/products" className={linkClass}>
+              right machine
+            </Link>
+            , mould and capacity before you invest.
           </p>
         </section>
 

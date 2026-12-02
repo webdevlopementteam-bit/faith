@@ -197,12 +197,18 @@ export default function BlowMouldingMachineManufacturerInTelangana() {
                 keeps running for years.
               </p>
               <p className="text-gray-700">
-                Faith Engineering Works is a trusted blow moulding machine
-                manufacturer in Telangana and Hyderabad. We have been designing
-                and building machines in-house since 2000. Our machines produce
-                bottles, jerry cans and containers from 100ml to 10 litres, with
-                Single, Double and Triple Head options and an Auto De-Flashing
-                system for a clean finish.
+                Faith Engineering Works is a trusted{" "}
+                <Link href="/contact-us" className={linkClass}>
+                  blow moulding machine manufacturer in Telangana
+                </Link>{" "}
+                and Hyderabad. We have been designing and building machines
+                in-house since 2000. Our machines produce bottles, jerry cans
+                and containers from 100ml to 10 litres, with Single, Double and
+                Triple Head options and an{" "}
+                <strong className="text-gray-900">
+                  Auto De-Flashing system
+                </strong>{" "}
+                for a clean finish.
               </p>
               <p className="text-gray-700">
                 Every machine is made to suit your product, container size and
@@ -357,8 +363,11 @@ export default function BlowMouldingMachineManufacturerInTelangana() {
             ))}
           </ul>
           <p className="text-gray-700">
-            Whatever you want to manufacture, we will help you choose the right
-            machine, mould and capacity before you invest.
+            Whatever you want to manufacture, we will help you choose the{" "}
+            <Link href="/products" className={linkClass}>
+              right machine
+            </Link>
+            , mould and capacity before you invest.
           </p>
         </section>
 

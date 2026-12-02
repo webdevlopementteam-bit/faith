@@ -271,19 +271,24 @@ export default function AutomaticJharkhand({ product }) {
           <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
             <div className="space-y-5 lg:col-span-6">
               <p className="text-gray-700">
-                Want to raise output without hiring more workers? The 2 Litre
-                Double Head Single Stage Blow Moulding Machine makes two
-                containers per cycle, with quick heating and forming for
-                consistent quality and uniform wall thickness.
+                Want to raise output without hiring more workers? The{" "}
+                <Link href="/products" className={linkClass}>
+                  2 Litre Double Head Single Stage Blow Moulding Machine
+                </Link>{" "}
+                makes two containers per cycle, with quick heating and forming
+                for consistent quality and uniform wall thickness.
               </p>
               <p className="text-gray-700">
-                Faith Engineering Works is an automatic blow moulding machine
-                manufacturer in Jharkhand, supplying and supporting businesses
-                in Ranchi, Jamshedpur and Dhanbad. We build this model with dual
-                heads for simultaneous moulding, which raises output and cuts
-                cycle time. It is user-friendly, energy-efficient and built to
-                waste less material, with robust construction for durable,
-                high-volume production of 2-litre containers.
+                Faith Engineering Works is an{" "}
+                <Link href="/contact-us" className={linkClass}>
+                  automatic blow moulding machine manufacturer in Jharkhand
+                </Link>
+                , supplying and supporting businesses in Ranchi, Jamshedpur and
+                Dhanbad. We build this model with dual heads for simultaneous
+                moulding, which raises output and cuts cycle time. It is
+                user-friendly, energy-efficient and built to waste less
+                material, with robust construction for durable, high-volume
+                production of 2-litre containers.
               </p>
               <p className="flex flex-wrap gap-x-3 gap-y-2 font-semibold text-gray-800">
                 <Link href="/contact-us" className={linkClass}>
@@ -350,10 +355,10 @@ export default function AutomaticJharkhand({ product }) {
           <h2 className={h2Class}>What "Automatic" Should Actually Mean</h2>
           <p className="text-gray-700">
             Many machines are sold as "automatic" even when a worker still has
-            to trim flash or load material by hand. A machine is only fully
-            automatic when the whole cycle (melting, forming, blowing, cooling
-            and trimming) runs without a person stepping in. That is the
-            standard we build to.
+            to trim flash or load material by hand. A machine is only{" "}
+            <strong className="text-gray-900">fully automatic</strong> when the
+            whole cycle (melting, forming, blowing, cooling and trimming) runs
+            without a person stepping in. That is the standard we build to.
           </p>
         </section>
 

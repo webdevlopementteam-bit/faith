@@ -279,12 +279,15 @@ export default function HDPEBlowMoldingMachineTelangana() {
                 set up for HDPE.
               </p>
               <p className="text-gray-700">
-                Faith Engineering Works is an HDPE blow moulding machine
-                manufacturer in Telangana, supplying and supporting businesses
-                in Hyderabad and across the state. We have been building every
-                machine in-house since 2000 at our Bawana Industrial Area
-                facility in Delhi, and we calibrate each one for HDPE
-                specifically, not for "plastic" in general.
+                Faith Engineering Works is an{" "}
+                <Link href="/contact-us" className={linkClass}>
+                  HDPE blow moulding machine manufacturer in Telangana
+                </Link>
+                , supplying and supporting businesses in Hyderabad and across
+                the state. We have been building every machine in-house since
+                2000 at our Bawana Industrial Area facility in Delhi, and we
+                calibrate each one for HDPE specifically, not for "plastic" in
+                general.
               </p>
               <p className="text-gray-700">
                 Our machines produce containers from 100ml to 10 litres, with
@@ -451,8 +454,11 @@ export default function HDPEBlowMoldingMachineTelangana() {
         <section className="space-y-5">
           <h2 className={h2Class}>Serving Hyderabad & All of Telangana</h2>
           <p className="text-gray-700">
-            As an HDPE blow moulding machine manufacturer in Hyderabad and
-            across the state, we mostly work with:
+            As an{" "}
+            <strong className="text-gray-900">
+              HDPE blow moulding machine manufacturer in Hyderabad
+            </strong>{" "}
+            and across the state, we mostly work with:
           </p>
           <ul className="list-disc space-y-2 pl-6 text-gray-700">
             {customers.map((customer) => (
@@ -462,8 +468,11 @@ export default function HDPEBlowMoldingMachineTelangana() {
           <p className="text-gray-700">
             These are products where HDPE's chemical resistance does real work,
             not just sits on a spec sheet. Tell us what you want to manufacture,
-            and we will help you choose the right machine, mould and capacity
-            before you invest.
+            and we will help you choose the{" "}
+            <Link href="/products" className={linkClass}>
+              right machine
+            </Link>
+            , mould and capacity before you invest.
           </p>
           <Link href="/contact-us" className={ctaClass}>
             👉 Talk to Us About Your Container

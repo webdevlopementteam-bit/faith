@@ -7,6 +7,15 @@ import ProductDetailView from "@/components/ProductDetailView";
 import CategoryPageView from "@/components/CategoryPageView";
 import AutoDeflashingTelangana from "@/components/product-pages/AutoDeflashingTelangana";
 import AutomaticJharkhand from "@/components/product-pages/AutomaticJharkhand";
+import AutoDeflashingUttarPradesh from "@/components/product-pages/AutoDeflashingUttarPradesh";
+import AutomaticUttarakhand from "@/components/product-pages/AutomaticUttarakhand";
+import AutomaticTelangana from "@/components/product-pages/AutomaticTelangana";
+import AutomaticUttarPradesh from "@/components/product-pages/AutomaticUttarPradesh";
+import PlasticUttarakhand from "@/components/product-pages/PlasticUttarakhand";
+import PlasticPunjab from "@/components/product-pages/PlasticPunjab";
+import PlasticJharkhand from "@/components/product-pages/PlasticJharkhand";
+import PlasticUttarPradesh from "@/components/product-pages/PlasticUttarPradesh";
+import PlasticTelangana from "@/components/product-pages/PlasticTelangana";
 
 const SITE_URL = "https://www.blowmouldmachinemanufacturer.com";
 
@@ -17,6 +26,21 @@ const customProductPages = {
     AutoDeflashingTelangana,
   "automatic-blow-moulding-machine-manufacturer-in-jharkhand":
     AutomaticJharkhand,
+  "auto-deflashing-blow-moulding-machine-manufacturer-in-uttar-pradesh":
+    AutoDeflashingUttarPradesh,
+  "automatic-blow-moulding-machine-manufacturer-in-uttarakhand":
+    AutomaticUttarakhand,
+  "automatic-blow-moulding-machine-manufacturer-in-telangana":
+    AutomaticTelangana,
+  "automatic-blow-moulding-machine-manufacturer-in-uttar-pradesh":
+    AutomaticUttarPradesh,
+  "plastic-blow-moulding-machine-manufacturer-in-uttarakhand":
+    PlasticUttarakhand,
+  "plastic-blow-moulding-machine-manufacturer-in-punjab": PlasticPunjab,
+  "plastic-blow-moulding-machine-manufacturer-in-jharkhand": PlasticJharkhand,
+  "plastic-blow-moulding-machine-manufacturer-in-uttar-pradesh":
+    PlasticUttarPradesh,
+  "plastic-blow-moulding-machine-manufacturer-in-telangana": PlasticTelangana,
 };
 
 const getCleanSlug = (slug = "") => {
