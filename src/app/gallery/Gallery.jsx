@@ -17,6 +17,7 @@ const exhibitions = [
     event: "Plast Expo 2026",
     location: "Kanpur, Uttar Pradesh",
     folder: "kanpur",
+    perView: 2,
     images: ["k1.webp", "k2.webp", "k3.webp"],
   },
   {
@@ -24,6 +25,9 @@ const exhibitions = [
     event: "PLAST PACK 2026",
     location: "Indore, Madhya Pradesh",
     folder: "indore",
+    perView: 2,
+    // All three photos are 16:9, so the frame matches them exactly.
+    aspectRatio: "16 / 9",
     images: ["i1.webp", "i2.webp", "i3.webp"],
   },
   {
@@ -31,6 +35,7 @@ const exhibitions = [
     event: "Plast India Exhibition",
     location: "Pragati Maidan, New Delhi",
     folder: "delhi",
+    perView: 2,
     images: ["d1.webp", "d2.webp", "d3.webp", "d4.webp", "d5.webp"],
   },
   {
@@ -38,6 +43,7 @@ const exhibitions = [
     event: "Plast Show Exhibition",
     location: "Surat, Gujarat",
     folder: "gujarat",
+    perView: 3,
     images: ["g1.webp", "g2.webp", "g3.webp", "g4.webp"],
   },
   {
@@ -45,6 +51,7 @@ const exhibitions = [
     event: "Isge",
     location: "Jalandhar, Punjab",
     folder: "punjab",
+    perView: 2,
     images: ["p1.webp", "p2.webp", "p3.webp", "p4.webp", "p5.webp"],
   },
   {
@@ -52,6 +59,7 @@ const exhibitions = [
     event: "Raj Plast",
     location: "Jaipur, Rajasthan",
     folder: "rajasthan",
+    perView: 3,
     images: ["r1.webp", "r2.webp", "r3.webp", "r4.webp"],
   },
 ];
@@ -143,7 +151,8 @@ export default function ExhibitionsSection() {
 
         <div className="space-y-12 md:space-y-24 w-full max-w-[1700px] mx-auto">
           {exhibitions.map((item, index) => {
-            const slidesPerViewCount = index === 0 || index === 2 ? 2 : 3;
+            // Wide landscape photos use 2 per view so they are not cropped.
+            const slidesPerViewCount = item.perView ?? 2;
 
             return (
               <motion.div
@@ -228,14 +237,15 @@ export default function ExhibitionsSection() {
                                 total: item.images.length,
                               })
                             }
-                            className="relative h-[210px] sm:h-[250px] md:h-[320px] w-full overflow-hidden rounded-xl md:rounded-2xl bg-neutral-100 shadow-md border border-neutral-200/60 group/image flex items-center justify-center cursor-pointer"
+                            style={{ aspectRatio: item.aspectRatio ?? "3 / 2" }}
+                            className="relative w-full overflow-hidden rounded-xl md:rounded-2xl bg-white shadow-md border border-neutral-200/60 group/image flex items-center justify-center cursor-pointer"
                           >
                             <Image
                               src={imgSrc}
                               alt={`${item.event} Image ${imgIdx + 1}`}
                               fill
                               sizes="(max-width: 768px) 98vw, (max-width: 1600px) 50vw, 35vw"
-                              className="object-cover p-1.5 md:p-2 transform transition-transform duration-700 group-hover/image:scale-105"
+                              className="object-contain p-1.5 md:p-2 transform transition-transform duration-700 group-hover/image:scale-105"
                               priority={imgIdx < 2}
                             />
                             {/* Hover Overlay with Zoom Icon */}
