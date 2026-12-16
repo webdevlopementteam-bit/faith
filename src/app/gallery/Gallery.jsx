@@ -14,6 +14,20 @@ import Breadcrumb from "@/components/Breadcrumb";
 const exhibitions = [
   {
     year: 2026,
+    event: "Plast Expo 2026",
+    location: "Kanpur, Uttar Pradesh",
+    folder: "kanpur",
+    images: ["k1.webp", "k2.webp", "k3.webp"],
+  },
+  {
+    year: 2026,
+    event: "PLAST PACK 2026",
+    location: "Indore, Madhya Pradesh",
+    folder: "indore",
+    images: ["i1.webp", "i2.webp", "i3.webp"],
+  },
+  {
+    year: 2026,
     event: "Plast India Exhibition",
     location: "Pragati Maidan, New Delhi",
     folder: "delhi",
